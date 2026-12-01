@@ -244,13 +244,8 @@
       <div class="case-row <%= index % 2 !== 0 ? 'reverse' : '' %> reveal">
 
         <!-- Screenshot -->
-        <a href="<%= item.link %>" target="_blank" rel="noopener" class="case-browser">
-          <div class="case-browser-bar">
-            <span style="background:#ff5f57"></span>
-            <span style="background:#febc2e"></span>
-            <span style="background:#28c840"></span>
-          </div>
-          <img src="<%= item.image %>" alt="<%= item.title %>" width="1200" height="661" loading="lazy" />
+        <a href="/portfolio/<%= item.slug %>" class="case-browser" aria-label="<%= item.title %> case study">
+          <img src="<%= item.image %>" alt="<%= item.title %> project preview" width="1200" height="675" loading="lazy" />
         </a>
 
         <!-- Content -->
@@ -273,9 +268,10 @@
             <p class="case-block-text case-result"><%= item.result %></p>
           </div>
 
-          <a href="<%= item.link %>" target="_blank" rel="noopener" class="case-cta">
-            View Live Project &rarr;
-          </a>
+          <div class="case-ctas">
+            <a href="/portfolio/<%= item.slug %>" class="case-cta">Read the Case Study &rarr;</a>
+            <a href="<%= item.link %>" target="_blank" rel="noopener" class="case-cta case-cta-muted">Visit Live Site &#8599;</a>
+          </div>
         </div>
 
       </div>

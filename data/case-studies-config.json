@@ -1,31 +1,44 @@
 {
   "caseStudies": [
     {
-      "title": "Pyscle",
+      "title": "The Psycle",
+      "slug": "the-psycle",
       "category": "Shopify E-commerce",
-      "image": "/images/result/thepsycle.webp",
+      "image": "/images/portfolio/the-psycle/home.webp",
       "link": "https://www.thepsycle.com",
-      "problem": "Outdated Shopify theme with poor mobile experience, no dynamic pricing, and limited customization options — making the store hard to manage and less effective for conversions.",
-      "solution": "Revamped the Shopify theme with responsive design, added dynamic pricing, and made the store fully customizable without developer intervention.",
-      "result": "Faster, smoother store with significantly improved mobile UX and better product presentation — measurable improvement in session duration."
+      "problem": "A premium sauna brand selling $13k–$17k builds on an outdated Shopify theme: hard to use on mobile, no way to price sauna options dynamically, and the team couldn't change much without a developer.",
+      "solution": "Revamped the theme with a cleaner, premium look, made every page mobile-first, built a configurator where finish, heater and roof options update the price instantly, and made sections editable in the theme customiser.",
+      "result": "A faster, smoother store with much better mobile UX and product presentation, and a measurable increase in session duration."
     },
     {
-      "title": "Mustdulce",
-      "category": "Web + SEO",
-      "image": "/images/result/mustdulce.webp",
-      "link": "https://www.mustdulce.ro",
-      "problem": "No existing website, no online presence, and no structured way to attract customers in a competitive local market.",
-      "solution": "Built the website from scratch with strong on-page SEO, structured content, and lead capture to drive organic traffic and direct inquiries.",
-      "result": "Consistent customer inquiries from organic search within 3 months of launch. A strong online presence generating real business leads."
+      "title": "RQ Solutions",
+      "slug": "rq-solutions",
+      "category": "Custom WordPress",
+      "image": "/images/portfolio/rq-solutions/home.webp",
+      "link": "https://rqsolutions.com.au",
+      "problem": "A medical-device regulatory consultancy with a generic, dated WordPress site that didn't explain the service clearly or bring in enquiries. The client wanted to keep updating everything himself.",
+      "solution": "Redesigned the site around how their clients buy, built a fully custom WordPress theme with no page builder, and made every section editable in the CMS, with clear calls to action and an enquiry form on every key page.",
+      "result": "The new site brings in leads, the client manages all the content himself, and he's very happy with the result."
     },
     {
-      "title": "Eden QR",
+      "title": "Threewise",
+      "slug": "threewise",
+      "category": "Next.js + Supabase",
+      "image": "/images/portfolio/threewise/home.webp",
+      "link": "https://www.threewise.studio",
+      "problem": "A senior product studio for seed-stage founders needed a website that feels as senior as their work, and that the partners could keep up to date themselves.",
+      "solution": "Built the site from scratch: a Next.js front end with case studies and a writing section, a Supabase back end, and an admin panel for editing case studies, articles and page content.",
+      "result": "A clean, fast studio website the partners run on their own. New case studies and articles go live without waiting on a developer."
+    },
+    {
+      "title": "EdenQR",
+      "slug": "edenqr",
       "category": "Digital Memorial Platform",
-      "image": "/images/result/edenqr.webp",
+      "image": "/images/portfolio/edenqr/home.webp",
       "link": "https://edenqr.co.il",
-      "problem": "The platform was half-built with major bugs and incomplete features, making it unstable and not launchable. There was no clear structure to deliver a usable product.",
-      "solution": "We took over the incomplete project, completed the entire system, fixed critical bugs, and refined all functionality. Ensured the platform was stable, scalable, and ready for real users.",
-      "result": "Successfully launched a fully functional digital memorial platform with QR-based memory pages. Users can now preserve and share memories of loved ones."
+      "problem": "A QR memorial platform started by another team and left half-built, with major bugs and missing features. It wasn't stable enough to put in front of grieving families.",
+      "solution": "Took over the codebase, fixed the bugs blocking launch, finished the memorial page (life story, timeline, photos, videos, family memories) and linked each QR plaque to its own page, mobile-first in Hebrew.",
+      "result": "A live, stable memorial platform that families use every day to remember the people they love."
     }
   ]
 }

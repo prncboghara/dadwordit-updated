@@ -71,7 +71,15 @@
             <span class="cd-block-num">02</span>
             <div>
               <h2 class="cd-block-title">Our Approach</h2>
+              <% if (Array.isArray(project.approach) && project.approach.length) { %>
+              <ul class="cd-block-list">
+                <% project.approach.forEach(function(step) { %>
+                <li><%= step %></li>
+                <% }); %>
+              </ul>
+              <% } else { %>
               <p class="cd-block-text">We designed a modular architecture using <%= (project.technologies || ['modern web technologies']).join(', ') %> to deliver a performant, maintainable solution that fits the client&rsquo;s long-term goals.</p>
+              <% } %>
             </div>
           </div>
 
@@ -131,6 +139,19 @@
       </div>
 
     </div>
+
+    <% if (Array.isArray(project.gallery) && project.gallery.length) { %>
+    <div class="cd-gallery">
+      <h2 class="cd-gallery-title">Project gallery</h2>
+      <div class="cd-gallery-grid">
+        <% project.gallery.forEach(function(img) { %>
+        <figure class="cd-gallery-item">
+          <img src="<%= img.src %>" alt="<%= img.alt %>" width="1200" height="900" loading="lazy" decoding="async" />
+        </figure>
+        <% }); %>
+      </div>
+    </div>
+    <% } %>
   </div>
 </section>
 
@@ -224,11 +245,25 @@
 .cd-block-title { font-size: 1rem; font-weight: 700; margin-bottom: 8px; color: var(--text); }
 .cd-block-text { font-size: .9rem; line-height: 1.75; color: var(--text-muted); margin: 0; }
 
+.product-stack { display: flex; flex-wrap: wrap; gap: 8px; }
+.stack-pill { padding: 5px 12px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 6px; font-size: .75rem; font-weight: 600; color: var(--text-muted); }
+.cd-block-list { list-style: disc; margin: 0; padding-left: 18px; font-size: .9rem; line-height: 1.75; color: var(--text-muted); }
+.cd-block-list li + li { margin-top: 4px; }
+
+/* Gallery */
+.cd-gallery { margin-top: 80px; }
+.cd-gallery-title { font-size: clamp(1.3rem, 2.5vw, 1.8rem); margin-bottom: 24px; }
+.cd-gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+@media (max-width: 768px) { .cd-gallery-grid { grid-template-columns: 1fr; gap: 16px; } }
+.cd-gallery-item { margin: 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
+.cd-gallery-item img { width: 100%; height: auto; display: block; }
+
 /* CTAs */
 .cd-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
 
 /* Right panel */
 .cd-right { position: sticky; top: 100px; }
+@media (max-width: 1024px) { .cd-right { position: static; } }
 
 .cd-image-panel { display: flex; flex-direction: column; gap: 16px; }
 
