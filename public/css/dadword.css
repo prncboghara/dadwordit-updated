@@ -984,3 +984,32 @@ h3.mini-h{letter-spacing:-.01em}
 .hero-paths-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#28c840;margin-right:4px}
 @media(max-width:576px){.hero-paths{padding:18px}.hero-path-main{padding:12px 14px}}
 .hero-paths-head{margin-bottom:16px}
+
+/* ----------------------------------------------------------
+   Working with us: founder + overlapping hours, trust row
+   ---------------------------------------------------------- */
+.wwu-section{padding:56px 0;border-bottom:1px solid var(--border)}
+.wwu-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:20px}
+.wwu-founder,.wwu-hours{background:var(--surface);border:1px solid var(--border);border-radius:var(--card-radius);padding:24px}
+.wwu-founder{display:flex;gap:20px;align-items:flex-start}
+.wwu-photo{width:88px;height:88px;border-radius:50%;object-fit:cover;flex:none}
+.wwu-kicker{font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin:0 0 10px}
+.wwu-name{font-size:1.15rem;font-weight:700;color:var(--text);margin:0}
+.wwu-role{font-size:.84rem;color:var(--text-muted);margin:2px 0 10px}
+.wwu-bio{font-size:.9rem;line-height:1.55;color:var(--text);margin:0 0 10px}
+.wwu-link{font-size:.84rem;font-weight:600;color:var(--accent)}
+.wwu-hours-list{list-style:none;margin:0;padding:0}
+.wwu-hours-list li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--border);font-size:.9rem;color:var(--text-muted)}
+.wwu-hours-list li:first-child{padding-top:0}
+.wwu-hours-list strong{color:var(--text);font-weight:600;text-align:right}
+.wwu-note{font-size:.82rem;color:var(--text-muted);margin:12px 0 0}
+.wwu-compact{grid-template-columns:1fr;margin-bottom:24px}
+.wwu-compact .wwu-photo{width:64px;height:64px}
+.trust-row{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin:20px 0 0;padding:0;font-size:.84rem;font-weight:600;color:var(--text-muted)}
+.trust-row li{display:inline-flex;align-items:center;gap:7px}
+.trust-row li::before{content:'\2713';color:var(--accent-2);font-weight:700}
+.trust-row a{color:inherit;text-decoration:underline;text-decoration-color:var(--border-hover);text-underline-offset:3px}
+.trust-row a:hover{color:var(--accent)}
+.trust-row-left{justify-content:flex-start}
+@media(max-width:991px){.wwu-grid{grid-template-columns:1fr}}
+@media(max-width:576px){.wwu-founder{flex-direction:column;gap:14px}.wwu-hours-list li{flex-direction:column;gap:2px}.wwu-hours-list strong{text-align:left}}

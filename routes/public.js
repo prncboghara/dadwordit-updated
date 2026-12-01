@@ -147,7 +147,7 @@ const OUR_WORK_FAQ_SCHEMA = {
             name: 'How do I start a similar project with Dadword IT?',
             acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Send a project inquiry via Contact Us, or book a free 30-minute strategy call on Let\'s Talk. We will assess fit and outline next steps.'
+                text: 'Send a project inquiry via Contact Us, or book a free 30-minute call on Let\'s Talk. We will assess fit and outline next steps.'
             }
         }
     ]
