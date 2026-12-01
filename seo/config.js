@@ -2,23 +2,23 @@ const { SITE, LOGO, OG_IMAGE, SAME_AS, ADDRESS, AREA_SERVED, ORGANIZATION, WEBSI
 
 const SEO_CONFIG = {
     index: {
-        title: 'Dadword IT | Shopify Stores, SaaS & Project Rescue',
+        title: 'Dadword IT | MVPs, SaaS & AI Integration Development',
         meta: {
-            description: 'Senior team building and rescuing Shopify stores and SaaS products since 2020. Projects from $5k, 100% Job Success on Upwork. Book a free call.',
-            keywords: 'Shopify development agency, SaaS development company, app rescue service, custom web portal development, Shopify app development agency, SaaS product engineering, AI-enhanced web development, web development agency USA, Node.js React Next.js agency',
+            description: 'Senior team building MVPs and SaaS products with AI integration, plus Shopify stores. Since 2020, projects from $4k. Book a free call.',
+            keywords: 'MVP development company, SaaS development company, AI integration services, Shopify development agency, app rescue service, custom web portal development, Shopify app development agency, SaaS product engineering, AI-enhanced web development, web development agency USA, Node.js React Next.js agency',
             author: 'Dadword IT'
         },
         og: {
-            title: 'Dadword IT | Shopify Stores, SaaS & Project Rescue',
-            description: 'A senior team of 6 building and rescuing Shopify stores and SaaS products for brands in Australia, Canada, Europe, Israel, the UK and the US.',
+            title: 'Dadword IT | MVPs, SaaS & AI Integration Development',
+            description: 'A senior team of 6 building MVPs and SaaS products with AI integration, plus Shopify stores, for startups in Australia, Canada, Europe, Israel, the UK and the US.',
             image: OG_IMAGE,
             url: `${SITE}/`,
             type: 'website'
         },
         twitter: {
             card: 'summary_large_image',
-            title: 'Dadword IT | Shopify Stores, SaaS & Project Rescue',
-            description: 'A senior team of 6 building and rescuing Shopify stores and SaaS products for brands in Australia, Canada, Europe, Israel, the UK and the US.',
+            title: 'Dadword IT | MVPs, SaaS & AI Integration Development',
+            description: 'A senior team of 6 building MVPs and SaaS products with AI integration, plus Shopify stores, for startups in Australia, Canada, Europe, Israel, the UK and the US.',
             image: OG_IMAGE
         },
         schema: {
