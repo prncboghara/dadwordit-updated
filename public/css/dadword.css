@@ -962,20 +962,20 @@ h3.mini-h{letter-spacing:-.01em}
 .hero-paths{background:var(--surface);border:1px solid var(--border);border-radius:var(--card-radius);box-shadow:var(--shadow-lg);padding:24px}
 .hero-paths-title{font-size:1.15rem;font-weight:700;color:var(--text);margin:0 0 4px}
 .hero-paths-sub{font-size:.84rem;color:var(--text-muted);margin:0 0 18px}
-.hero-paths-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.hero-paths-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .hero-path{border:1px solid var(--border);border-radius:var(--card-radius);background:var(--bg);overflow:hidden;transition:border-color var(--dur) var(--ease),box-shadow var(--dur) var(--ease)}
 .hero-path:hover{border-color:var(--text);box-shadow:var(--shadow-md)}
-.hero-path-main{display:flex;align-items:center;gap:14px;padding:14px 16px;color:inherit}
+.hero-path-main{display:flex;align-items:center;gap:14px;padding:12px 16px 8px;color:inherit}
 .hero-path-text{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
-.hero-path-title{font-weight:700;color:var(--text);font-size:.98rem}
-.hero-path-desc{font-size:.82rem;color:var(--text-muted)}
-.hero-path-meta{font-size:.8rem;color:var(--text-muted);margin-top:4px}
-.hero-path-meta strong{color:var(--accent)}
+.hero-path-title{font-weight:700;color:var(--text);font-size:.96rem}
+.hero-path-desc{font-size:.8rem;color:var(--text-muted)}
 .hero-path-arrow{font-size:1.1rem;color:var(--text);transition:transform var(--dur) var(--ease)}
 .hero-path:hover .hero-path-arrow{transform:translateX(4px)}
-.hero-path-ex{display:flex;align-items:center;gap:10px;padding:8px 16px;border-top:1px dashed var(--border);font-size:.76rem;font-weight:600;color:var(--text-muted)}
+.hero-path-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:0 16px 11px}
+.hero-path-meta{font-size:.78rem;color:var(--text-muted)}
+.hero-path-meta strong{color:var(--accent)}
+.hero-path-ex{font-size:.75rem;font-weight:600;color:var(--text-muted);white-space:nowrap}
 .hero-path-ex:hover{color:var(--accent)}
-.hero-path-ex img{width:48px;height:27px;object-fit:cover;border-radius:3px;border:1px solid var(--border);flex-shrink:0}
 .hero-paths-quote{margin:18px 0 0;padding:14px 16px;border-left:3px solid var(--accent);background:rgba(var(--accent-rgb),.05);border-radius:0 var(--card-radius) var(--card-radius) 0}
 .hero-paths-quote blockquote{margin:0 0 6px;font-size:.88rem;line-height:1.5;color:var(--text);font-style:italic}
 .hero-paths-quote figcaption{font-size:.74rem;color:var(--text-muted)}
