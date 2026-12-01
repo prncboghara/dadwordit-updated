@@ -309,6 +309,30 @@
   });
 
   /* ----------------------------------------------------------
+     Free offers: /contact-us?offer=... pre-selects the offer in the form
+     ---------------------------------------------------------- */
+  (function () {
+    var OFFERS = {
+      'shopify-audit': {
+        service: 'Free Shopify Store Audit',
+        hint: 'Your store URL, and anything you already know is not working (speed, mobile, checkout, conversions)...'
+      },
+      'rescue-review': {
+        service: 'Free Project Rescue Review',
+        hint: 'What the app does, what state it is in, what is broken or unfinished, and how we can get access to the code...'
+      }
+    };
+    var offer;
+    try { offer = OFFERS[new URLSearchParams(window.location.search).get('offer')]; } catch (e) { return; }
+    var sel = document.getElementById('f-service');
+    if (!offer || !sel) return;
+    sel.value = offer.service;
+    var msg = document.getElementById('f-message');
+    if (msg) msg.placeholder = offer.hint;
+    track('offer_view', { offer: offer.service, page: window.location.pathname });
+  })();
+
+  /* ----------------------------------------------------------
      Lead source: remember how this visit started (UTM tags, ad click id,
      external referrer, landing page) so the contact form can say where the
      lead came from. Kept in sessionStorage only (cleared when the tab

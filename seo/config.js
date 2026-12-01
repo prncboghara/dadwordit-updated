@@ -2,23 +2,23 @@ const { SITE, LOGO, OG_IMAGE, SAME_AS, ADDRESS, AREA_SERVED, ORGANIZATION, WEBSI
 
 const SEO_CONFIG = {
     index: {
-        title: 'Dadword IT | Web Portals, Shopify Apps & SaaS',
+        title: 'Dadword IT | Shopify Stores, SaaS & Project Rescue',
         meta: {
-            description: 'Senior-led agency building web portals, Shopify apps & SaaS for clients in the US, UK, Canada, Australia, EU & Gulf. Book a free discovery call.',
-            keywords: 'custom web portal development, Shopify app development agency, SaaS product engineering, AI-enhanced web development, web development agency USA, Node.js React Next.js agency',
+            description: 'Senior team building and rescuing Shopify stores and SaaS products since 2020. Projects from $5k, 100% Job Success on Upwork. Book a free call.',
+            keywords: 'Shopify development agency, SaaS development company, app rescue service, custom web portal development, Shopify app development agency, SaaS product engineering, AI-enhanced web development, web development agency USA, Node.js React Next.js agency',
             author: 'Dadword IT'
         },
         og: {
-            title: 'Dadword IT | Web Portals, Shopify Apps & SaaS',
-            description: 'Senior-led. AI-accelerated. Custom web portals, Shopify apps, and SaaS products for the US, UK, Canada, Australia, Europe and the Gulf.',
+            title: 'Dadword IT | Shopify Stores, SaaS & Project Rescue',
+            description: 'A senior team of 6 building and rescuing Shopify stores and SaaS products for brands in Australia, Canada, Europe, Israel, the UK and the US.',
             image: OG_IMAGE,
             url: `${SITE}/`,
             type: 'website'
         },
         twitter: {
             card: 'summary_large_image',
-            title: 'Dadword IT | Web Portals, Shopify Apps & SaaS',
-            description: 'Senior-led. AI-accelerated. Custom web portals, Shopify apps, and SaaS products for the US, UK, Canada, Australia, EU & Gulf.',
+            title: 'Dadword IT | Shopify Stores, SaaS & Project Rescue',
+            description: 'A senior team of 6 building and rescuing Shopify stores and SaaS products for brands in Australia, Canada, Europe, Israel, the UK and the US.',
             image: OG_IMAGE
         },
         schema: {
