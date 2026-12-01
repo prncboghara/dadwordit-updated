@@ -31,9 +31,9 @@
         <p class="wl-hero-sub"><%= s.hero.sub %></p>
         <div class="hero-ctas">
           <a href="<%= quoteUrl %>" class="btn-primary btn-lg"><%= s.hero.cta %></a>
-          <a href="/lets-talk" class="btn-outline btn-lg">Book a Call</a>
+          <a href="/lets-talk" class="btn-outline btn-lg">Book a Free Call</a>
         </div>
-        <p class="sp-est-link"><a href="/get-a-quote<%= s.formType ? '?type=' + s.formType : '' %>">Get a free quote in 1 minute &rarr;</a></p>
+        <p class="sp-est-link"><a href="/get-a-quote<%= s.formType ? '?type=' + s.formType : '' %>">Get a free quote within 24 hours &rarr;</a></p>
         <%- include('partials/upwork-proof', { variant: 'inline' }) %>
       </div>
 
@@ -271,6 +271,8 @@
      ========================================================= -->
 <%- include('partials/pricing') %>
 
+<%- include('partials/working-with-us') %>
+
 <section class="cta-section dw-section">
   <div class="dw-container">
     <span class="section-label" style="justify-content:center"><%= s.cta.label %></span>
@@ -278,7 +280,7 @@
     <p class="reveal reveal-d1"><%= s.cta.p %></p>
     <div class="cta-btns reveal reveal-d2">
       <a href="<%= quoteUrl %>" class="btn-primary btn-lg"><%= s.hero.cta %></a>
-      <a href="/lets-talk" class="btn-outline btn-lg">Book a Call</a>
+      <a href="/lets-talk" class="btn-outline btn-lg">Book a Free Call</a>
     </div>
   </div>
 </section>

@@ -144,13 +144,18 @@
 
     <div class="trust-badges">
       <% if (upwork) { %><a class="trust-badge" href="<%= upwork.profileUrl %>" target="_blank" rel="noopener"><span class="trust-badge-dot"></span> <%= upwork.badge %> on Upwork</a><% } %>
-      <% if (clutch) { %><a class="trust-badge" href="<%= clutch.profileUrl %>" target="_blank" rel="noopener"><span class="trust-badge-dot"></span> <%= clutch.rating %>&#9733; on Clutch</a><% } %>
+      <% if (clutch) { %><a class="trust-badge" href="<%= clutch.profileUrl %>" target="_blank" rel="noopener"><span class="trust-badge-dot"></span> <%= clutch.rating %>&#9733; on Clutch (<%= clutch.reviews %> reviews)</a><% } %>
       <span class="trust-badge"><span class="trust-badge-dot"></span> Shopify Partner</span>
       <span class="trust-badge"><span class="trust-badge-dot"></span> Building since 2020</span>
       <span class="trust-badge"><span class="trust-badge-dot"></span> 50+ Projects Delivered</span>
     </div>
   </div>
 </section>
+
+<!-- =========================================================
+     FOUNDER + OVERLAPPING HOURS
+     ========================================================= -->
+<%- include('partials/working-with-us') %>
 
 <!-- =========================================================
      SERVICES
@@ -239,7 +244,7 @@
         </p>
         <div class="hero-ctas reveal reveal-d3" style="margin-bottom:0">
           <a href="/white-label" class="btn-primary btn-lg">Explore Partnerships</a>
-          <a href="/lets-talk" class="btn-outline btn-lg">Book a Partner Call</a>
+          <a href="/lets-talk" class="btn-outline btn-lg">Book a Free Call</a>
         </div>
       </div>
       <div class="wl-band-points reveal reveal-d2">
@@ -468,8 +473,9 @@
     </p>
     <div class="cta-btns reveal reveal-d2">
       <a href="/contact-us" class="btn-primary btn-lg">Start a Project</a>
-      <a href="/lets-talk" class="btn-outline btn-lg">Book a Discovery Call</a>
+      <a href="/lets-talk" class="btn-outline btn-lg">Book a Free Call</a>
     </div>
+    <%- include('partials/trust-row') %>
   </div>
 </section>
 

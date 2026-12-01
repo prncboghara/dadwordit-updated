@@ -1,0 +1,10 @@
+<%
+  /* Risk-reducers shown next to CTAs. Usage: include('partials/trust-row') */
+  var trU = (typeof upwork !== 'undefined' && upwork) ? upwork : null;
+%>
+<ul class="trust-row<%= (typeof align !== 'undefined' && align === 'left') ? ' trust-row-left' : '' %>" aria-label="How we reduce your risk">
+  <li>NDA on request</li>
+  <li>Milestone payments</li>
+  <li>You own the code</li>
+  <% if (trU) { %><li><a href="<%= trU.agencyUrl || trU.profileUrl %>" target="_blank" rel="noopener">Upwork escrow available</a></li><% } %>
+</ul>

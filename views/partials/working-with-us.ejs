@@ -1,0 +1,40 @@
+<%
+  /* Founder + overlapping working hours for foreign clients.
+     Usage: include('partials/working-with-us')                      -> full section
+            include('partials/working-with-us', { variant: 'compact' }) -> stacked block, no section wrapper */
+  var wwuCompact = (typeof variant !== 'undefined' && variant === 'compact');
+  var wwuU = (typeof upwork !== 'undefined' && upwork) ? upwork : null;
+%>
+<% if (!wwuCompact) { %>
+<section class="wwu-section">
+  <div class="dw-container">
+<% } %>
+    <div class="wwu-grid<%= wwuCompact ? ' wwu-compact' : '' %>">
+      <div class="wwu-founder">
+        <img class="wwu-photo" src="/images/team/prince-boghara.webp" alt="Prince Boghara, founder of Dadword IT" width="88" height="88" loading="lazy" />
+        <div>
+          <p class="wwu-kicker">You work with the founder</p>
+          <p class="wwu-name">Prince Boghara</p>
+          <p class="wwu-role">Founder &amp; CEO, Dadword IT</p>
+          <p class="wwu-bio">
+            6 years building and rescuing web apps<% if (wwuU) { %>, <%= wwuU.hours %> hours on Upwork with <%= wwuU.jobSuccess %> Job Success<% } %>.
+            I'm on your first call and stay your point of contact until launch.
+          </p>
+          <a class="wwu-link" href="https://www.linkedin.com/in/prncboghara/" target="_blank" rel="noopener">Connect on LinkedIn &#8599;</a>
+        </div>
+      </div>
+
+      <div class="wwu-hours">
+        <p class="wwu-kicker">Working hours that overlap with yours</p>
+        <ul class="wwu-hours-list">
+          <li><span>UK &amp; Europe</span><strong>Mornings to early afternoon</strong></li>
+          <li><span>Australia &amp; NZ</span><strong>Afternoons</strong></li>
+          <li><span>US East</span><strong>Morning calls on request</strong></li>
+        </ul>
+        <p class="wwu-note">Based in India (GMT+5:30). A written update every working day and a demo every week.</p>
+      </div>
+    </div>
+<% if (!wwuCompact) { %>
+  </div>
+</section>
+<% } %>
