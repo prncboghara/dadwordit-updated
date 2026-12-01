@@ -45,6 +45,52 @@
             ]
         },
         {
+            "logo": "/images/portfolio/toxin-dodger/card.webp",
+            "tags": [
+                "Shopify",
+                "E-commerce"
+            ],
+            "title": "Toxin Dodger - Custom Shopify Theme",
+            "technologies": [
+                "Shopify",
+                "Liquid",
+                "JavaScript"
+            ],
+            "link": "https://toxindodger.com",
+            "desktopImage": "/images/portfolio/toxin-dodger/01-cover.webp",
+            "bgClass": "bg-gradient3",
+            "portfolioImg": "/images/portfolio/toxin-dodger/card.webp",
+            "sortTitle": "Toxin Dodger",
+            "slug": "toxin-dodger",
+            "service": "shopify-app-development",
+            "description": "Toxin Dodger is an Australian brand selling plastic-free toothbrushes, silk floss and replacement heads, loved by 25,000+ Aussie families. Plastic-free oral care is a new idea for most shoppers, so the store had to explain the problem with plastic toothbrushes and floss, build trust quickly and make buying easy, especially on mobile.",
+            "approach": [
+                "Designed and built a custom Shopify theme on Shopify's Beauty theme",
+                "Story-led homepage: the problem, the solution, verified reviews and the brand story",
+                "Product pages built around clear benefits, star ratings and add-ons",
+                "Mobile-first layout on every page"
+            ],
+            "outcome": "A clean, story-led store that explains why plastic-free matters and makes it easy to buy on any device.",
+            "gallery": [
+                {
+                    "src": "/images/portfolio/toxin-dodger/02-homepage.webp",
+                    "alt": "Toxin Dodger homepage: problem, solution and brand story sections"
+                },
+                {
+                    "src": "/images/portfolio/toxin-dodger/03-product.webp",
+                    "alt": "Toxin Dodger product page on desktop and mobile"
+                },
+                {
+                    "src": "/images/portfolio/toxin-dodger/04-mobile.webp",
+                    "alt": "Toxin Dodger store on mobile"
+                },
+                {
+                    "src": "/images/portfolio/toxin-dodger/05-case-study.webp",
+                    "alt": "Toxin Dodger case study summary"
+                }
+            ]
+        },
+        {
             "slug": "rq-solutions",
             "sortTitle": "RQ Solutions",
             "title": "RQ Solutions - Custom WordPress Redesign",
