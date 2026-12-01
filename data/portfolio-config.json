@@ -234,26 +234,48 @@
         {
             "logo": "/images/client/c-m-perfume-online-portfolio.webp",
             "tags": [
-                "Design",
-                "Coding"
+                "Shopify",
+                "E-commerce"
             ],
-            "title": "Perfume Online - E commerce",
+            "title": "Perfume Online - Shopify Fragrance Store",
             "technologies": [
-                "Shopify"
+                "Shopify",
+                "Liquid",
+                "JavaScript"
             ],
             "link": "https://perfumeonline.ca/",
-            "desktopImage": "/images/portfolio/portfolio-wide-3.webp",
-            "mobileImage": "/images/portfolio/portfolio-wide-3a.webp",
+            "desktopImage": "/images/portfolio/perfume-online/01-cover.webp",
             "bgClass": "bg-gradient3",
-            "portfolioImg": "/images/portfolio/perfume-online.webp",
+            "portfolioImg": "/images/portfolio/perfume-online/card.webp",
             "sortTitle": "Perfume Online",
             "slug": "perfumeonline",
-            "images": [
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/m-wise.webp"
+            "service": "shopify-app-development",
+            "description": "Perfume Online is one of Canada's biggest online fragrance retailers, selling 14,000+ scents from 600+ brands. With a catalogue that size, shoppers need to find the right fragrance, size and price quickly, on any device.",
+            "approach": [
+                "Designed and built the Shopify store",
+                "Collection pages with filters and sorting, plus an A–Z brand directory",
+                "Product pages with size and tester variants, reviews and pay-later options",
+                "Made every page mobile-first and responsive"
             ],
-            "service": "shopify-app-development"
+            "outcome": "A fast, easy-to-shop store for a huge catalogue, trusted by shoppers across Canada with 27,900+ customer reviews.",
+            "gallery": [
+                {
+                    "src": "/images/portfolio/perfume-online/02-catalogue.webp",
+                    "alt": "Perfume Online brand directory, deals and collection pages"
+                },
+                {
+                    "src": "/images/portfolio/perfume-online/03-product.webp",
+                    "alt": "Perfume Online product page on desktop and mobile"
+                },
+                {
+                    "src": "/images/portfolio/perfume-online/04-mobile.webp",
+                    "alt": "Perfume Online on mobile"
+                },
+                {
+                    "src": "/images/portfolio/perfume-online/05-case-study.webp",
+                    "alt": "Perfume Online case study summary"
+                }
+            ]
         },
         {
             "logo": "/images/client/pilim.webp",
