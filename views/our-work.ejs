@@ -57,7 +57,7 @@
         <div class="port-body">
           <div class="port-tags">
             <span class="port-tag"><%= cat %></span>
-            <% (item.technologies || []).slice(0, 2).forEach(function(tech) { %>
+            <% techs.filter(function(t){ return t !== cat; }).slice(0, 2).forEach(function(tech) { %>
             <span class="port-tag"><%= tech %></span>
             <% }); %>
           </div>
