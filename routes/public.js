@@ -169,6 +169,11 @@ router.get('/', async (req, res) => {
 // Customer Story app was discontinued; keep the old case study URL from 404ing
 router.get('/portfolio/customer-story', (req, res) => res.redirect(301, '/our-work'));
 
+// Projects removed from the portfolio; keep their old URLs from 404ing
+['greeteat', 'lumity', 'organizm', 'every'].forEach(slug =>
+    router.get(`/portfolio/${slug}`, (req, res) => res.redirect(301, '/our-work'))
+);
+
 router.get('/portfolio/:slug', async (req, res) => {
     const slug = req.params.slug;
     let recent_blogs = await getRecentBlogs();

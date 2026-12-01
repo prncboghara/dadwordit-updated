@@ -1,69 +1,235 @@
 {
     "portfolioItems": [
         {
-            "logo": "/images/client/c-m-wise-portfolio.webp",
+            "slug": "the-psycle",
+            "sortTitle": "The Psycle",
+            "title": "The Psycle - Premium Shopify Store with Sauna Configurator",
             "tags": [
-                "Design",
-                "Coding"
+                "Shopify",
+                "E-commerce"
             ],
-            "title": "M-Wise - Loyalty Program Management",
             "technologies": [
-                "HTML, CSS, Bootstrap",
-                "Angular",
-                "React Js",
-                "Next Js"
+                "Shopify",
+                "Liquid",
+                "JavaScript"
             ],
-            "link": "https://m-wise.eu/",
-            "desktopImage": "/images/portfolio/portfolio-wide-1.webp",
-            "mobileImage": "/images/portfolio/portfolio-wide-1a.webp",
-            "bgClass": "bg-gradient1",
-            "portfolioImg": "/images/portfolio/m-wise.webp",
-            "sortTitle": "M-Wise",
-            "slug": "m-wise",
-            "description": "M-Wise is a modern loyalty program management platform designed to help businesses engage customers, improve retention, and track performance. Our team built a scalable and high-performance solution using modern frontend frameworks and optimized UI/UX to ensure seamless user experience across devices.",
-            "images": [
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/portfolio-wide-2.webp",
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/portfolio-wide-2.webp",
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/portfolio-wide-2.webp",
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/portfolio-wide-2.webp"
+            "link": "https://www.thepsycle.com",
+            "service": "shopify-app-development",
+            "portfolioImg": "/images/portfolio/the-psycle/card.webp",
+            "desktopImage": "/images/portfolio/the-psycle/01-cover.webp",
+            "description": "The Psycle sells non-toxic, Finnish-standard home saunas and ice baths in Australia, with builds from around $13k to $17k. The store ran on an outdated Shopify theme that was hard to use on mobile, had no way to price sauna options dynamically, and the team couldn't change much without a developer.",
+            "approach": [
+                "Revamped the Shopify theme with a cleaner, premium look",
+                "Made every page fully responsive and mobile-first",
+                "Built dynamic pricing into the product page: finish, heater and roof options update the total instantly",
+                "Made sections editable in the theme customiser, so the team can update content without a developer"
             ],
-            "service": "web-portal-development"
+            "outcome": "A faster, smoother store with much better mobile UX and product presentation, and a measurable increase in session duration.",
+            "gallery": [
+                {
+                    "src": "/images/portfolio/the-psycle/02-configurator.webp",
+                    "alt": "Sauna configurator with live pricing"
+                },
+                {
+                    "src": "/images/portfolio/the-psycle/03-product-page.webp",
+                    "alt": "The Psycle product page"
+                },
+                {
+                    "src": "/images/portfolio/the-psycle/04-mobile.webp",
+                    "alt": "The Psycle store on mobile"
+                },
+                {
+                    "src": "/images/portfolio/the-psycle/05-case-study.webp",
+                    "alt": "The Psycle case study summary"
+                }
+            ]
         },
         {
-            "logo": "/images/client/c-m-greeteat-portfolio.webp",
+            "slug": "rq-solutions",
+            "sortTitle": "RQ Solutions",
+            "title": "RQ Solutions - Custom WordPress Redesign",
             "tags": [
-                "Design",
-                "Coding"
+                "WordPress",
+                "Web Design"
             ],
-            "title": "Greeteat - Online Meeting",
             "technologies": [
-                "HTML, CSS, Bootstrap",
+                "WordPress",
+                "PHP",
+                "Advanced Custom Fields"
+            ],
+            "link": "https://rqsolutions.com.au",
+            "service": "web-portal-development",
+            "portfolioImg": "/images/portfolio/rq-solutions/card.webp",
+            "desktopImage": "/images/portfolio/rq-solutions/01-cover.webp",
+            "description": "RQ Solutions helps overseas medical-device manufacturers get approved and sold in Australia, covering TGA registration, Australian Sponsorship and reimbursement. Their old WordPress site was generic and dated: it didn't explain the service clearly or bring in enquiries. The client also wanted to keep updating everything himself in WordPress.",
+            "approach": [
+                "Redesigned the whole website around how their clients buy: a clear offer, a 5-step pathway, who they help, services, testimonials and insights",
+                "Built a fully custom WordPress theme, with no page builder or off-the-shelf template",
+                "Made every section editable in the CMS: headlines, pathway steps, services, testimonials, articles, partners and contact details",
+                "Added clear calls to action and an enquiry form on every key page",
+                "Made it responsive on every device"
+            ],
+            "outcome": "The new site brings in leads, the client manages all the content himself, and he's very happy with the result.",
+            "gallery": [
+                {
+                    "src": "/images/portfolio/rq-solutions/02-before-after.webp",
+                    "alt": "RQ Solutions website before and after"
+                },
+                {
+                    "src": "/images/portfolio/rq-solutions/03-pages.webp",
+                    "alt": "RQ Solutions custom pages"
+                },
+                {
+                    "src": "/images/portfolio/rq-solutions/04-editable-cms.webp",
+                    "alt": "Editable sections in the WordPress CMS"
+                },
+                {
+                    "src": "/images/portfolio/rq-solutions/05-mobile.webp",
+                    "alt": "RQ Solutions on mobile"
+                },
+                {
+                    "src": "/images/portfolio/rq-solutions/06-case-study.webp",
+                    "alt": "RQ Solutions case study summary"
+                }
+            ]
+        },
+        {
+            "slug": "threewise",
+            "sortTitle": "Threewise",
+            "title": "Threewise - Next.js Studio Website with Admin CMS",
+            "tags": [
+                "Web Development",
+                "Full-Stack"
+            ],
+            "technologies": [
+                "Next.js",
+                "Supabase",
+                "React"
+            ],
+            "link": "https://www.threewise.studio",
+            "service": "web-portal-development",
+            "portfolioImg": "/images/portfolio/threewise/card.webp",
+            "desktopImage": "/images/portfolio/threewise/01-cover.webp",
+            "description": "Threewise is a senior product practice for seed-stage founders: three partners covering product architecture, UX and design. They needed a website that feels as senior as their work, and that they could keep up to date themselves.",
+            "approach": [
+                "Next.js front end: home, work index, case study pages and a writing section",
+                "Supabase back end: Postgres database, admin login and image storage",
+                "Admin panel where the team adds and edits case studies, articles and page content without a developer",
+                "Fully responsive, fast and search-friendly"
+            ],
+            "outcome": "A clean, fast studio website the partners run on their own. New case studies and articles go live without waiting on a developer.",
+            "gallery": [
+                {
+                    "src": "/images/portfolio/threewise/02-pages.webp",
+                    "alt": "Threewise website pages"
+                },
+                {
+                    "src": "/images/portfolio/threewise/03-how-it-works.webp",
+                    "alt": "How the Threewise admin CMS works"
+                },
+                {
+                    "src": "/images/portfolio/threewise/04-mobile.webp",
+                    "alt": "Threewise on mobile"
+                },
+                {
+                    "src": "/images/portfolio/threewise/05-case-study.webp",
+                    "alt": "Threewise case study summary"
+                }
+            ]
+        },
+        {
+            "slug": "edenqr",
+            "sortTitle": "EdenQR",
+            "title": "EdenQR - Digital Memorial Platform",
+            "tags": [
+                "Web Platform",
+                "Shopify"
+            ],
+            "technologies": [
+                "React",
+                "Node.js",
+                "Shopify"
+            ],
+            "link": "https://edenqr.co.il",
+            "service": "web-portal-development",
+            "portfolioImg": "/images/portfolio/edenqr/card.webp",
+            "desktopImage": "/images/portfolio/edenqr/01-cover.webp",
+            "description": "EdenQR turns a QR plaque on a headstone into a living memorial page with a life story, timeline, photos, videos and memories shared by family and friends. The platform had been started by another team and was only half-built: major bugs and missing features meant it wasn't stable enough to put in front of grieving families.",
+            "approach": [
+                "Audited and took over the existing codebase",
+                "Fixed the critical bugs that were blocking launch",
+                "Finished the memorial page: life story, timeline, photos, videos and family memories",
+                "Connected each QR plaque to its own memorial page, sold through a Shopify store",
+                "Built it mobile-first in Hebrew, right-to-left",
+                "Kept the owner in control of which shared memories appear"
+            ],
+            "outcome": "A live, stable memorial platform that families use every day to remember the people they love.",
+            "gallery": [
+                {
+                    "src": "/images/portfolio/edenqr/02-how-it-works.webp",
+                    "alt": "How EdenQR works"
+                },
+                {
+                    "src": "/images/portfolio/edenqr/03-memorial-sections.webp",
+                    "alt": "EdenQR memorial page sections"
+                },
+                {
+                    "src": "/images/portfolio/edenqr/04-store-and-platform.webp",
+                    "alt": "EdenQR Shopify store and web platform"
+                },
+                {
+                    "src": "/images/portfolio/edenqr/05-case-study.webp",
+                    "alt": "EdenQR case study summary"
+                }
+            ]
+        },
+        {
+            "logo": "/images/client/c-m-wise-portfolio.webp",
+            "tags": [
+                "Web Portal",
+                "SaaS"
+            ],
+            "title": "M-Wise - Loyalty Platform Front End",
+            "technologies": [
+                "Angular",
                 "React JS",
-                "Node JS"
+                "Next JS",
+                "HTML, CSS, Bootstrap"
             ],
-            "link": "https://greeteat.com/",
-            "desktopImage": "/images/portfolio/portfolio-wide-2.webp",
-            "mobileImage": "/images/portfolio/portfolio-wide-2a.webp",
-            "bgClass": "bg-gradient2",
-            "portfolioImg": "/images/portfolio/greet-eat.webp",
-            "sortTitle": "Greeteat",
-            "slug": "greeteat",
-            "description": "Greeteat is an online meeting platform that helps teams schedule, host, and follow up on conversations in one place. We built a responsive React and Node.js experience focused on fast join flows, clear agendas, and a clean interface that works across desktop and mobile.",
-            "images": [
-                "/images/portfolio/greet-eat.webp",
-                "/images/portfolio/portfolio-wide-2.webp",
-                "/images/portfolio/greet-eat.webp",
-                "/images/portfolio/portfolio-wide-2.webp",
-                "/images/portfolio/greet-eat.webp",
-                "/images/portfolio/portfolio-wide-2.webp",
-                "/images/portfolio/greet-eat.webp",
-                "/images/portfolio/portfolio-wide-2.webp"
+            "link": "https://m-wise.eu/",
+            "desktopImage": "/images/portfolio/m-wise/01-cover.webp",
+            "mobileImage": "/images/portfolio/portfolio-wide-1a.webp",
+            "bgClass": "bg-gradient1",
+            "portfolioImg": "/images/portfolio/m-wise/card.webp",
+            "sortTitle": "M-Wise",
+            "slug": "m-wise",
+            "description": "m–wise Loyalty Cloud is an award-winning loyalty platform used by B2B and B2C brands across Europe. They needed a fast, scalable front end that presents a feature-rich product (rewards, personalisation, AI, integrations and white-label apps) clearly to brands, on desktop and mobile.",
+            "service": "web-portal-development",
+            "approach": [
+                "Built responsive interfaces in Angular, React and Next.js",
+                "Turned a complex, feature-rich product into clear, visual pages for product, expertise and clients",
+                "Optimised the UI/UX so every page works smoothly across devices",
+                "Kept the front end modular and scalable as the platform grows"
             ],
-            "service": "saas-development"
+            "outcome": "A scalable, high-performance experience that works smoothly on every device and presents the m–wise Loyalty Cloud clearly to B2B and B2C brands.",
+            "gallery": [
+                {
+                    "src": "/images/portfolio/m-wise/02-pages.webp",
+                    "alt": "m–wise Loyalty Cloud, app and clients pages"
+                },
+                {
+                    "src": "/images/portfolio/m-wise/03-features.webp",
+                    "alt": "m–wise product sections on the home page"
+                },
+                {
+                    "src": "/images/portfolio/m-wise/04-mobile.webp",
+                    "alt": "m–wise website on mobile"
+                },
+                {
+                    "src": "/images/portfolio/m-wise/05-case-study.webp",
+                    "alt": "m–wise case study summary"
+                }
+            ]
         },
         {
             "logo": "/images/client/c-m-perfume-online-portfolio.webp",
@@ -90,106 +256,50 @@
             "service": "shopify-app-development"
         },
         {
-            "logo": "/images/client/c-m-lumity-portfolio.webp",
-            "tags": [
-                "Design",
-                "Coding"
-            ],
-            "title": "Lumity - Landing Page",
-            "technologies": [
-                "HTML, CSS, Bootstrap",
-                "PHP",
-                "Laravel"
-            ],
-            "link": "https://lumity.com/",
-            "desktopImage": "/images/portfolio/portfolio-wide-4.webp",
-            "mobileImage": "/images/portfolio/portfolio-wide-4a.webp",
-            "bgClass": "bg-gradient4",
-            "portfolioImg": "/images/portfolio/lumity.webp",
-            "sortTitle": "Lumity",
-            "slug": "lumity",
-            "images": [
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/m-wise.webp"
-            ],
-            "service": "web-portal-development"
-        },
-        {
-            "logo": "/images/portfolio/organizm.webp",
-            "tags": [
-                "Design",
-                "Coding"
-            ],
-            "title": "Organizm - Decision Making System",
-            "technologies": [
-                "HTML, CSS, Bootstrap",
-                "Angular",
-                "Node"
-            ],
-            "link": "https://organizm.ro/",
-            "desktopImage": "/images/portfolio/portfolio-wide-5.webp",
-            "mobileImage": "/images/portfolio/portfolio-wide-5a.webp",
-            "bgClass": "bg-gradient4",
-            "portfolioImg": "/images/portfolio/organizm.webp",
-            "sortTitle": "Organizm",
-            "slug": "organizm",
-            "images": [
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/m-wise.webp"
-            ],
-            "service": "web-portal-development"
-        },
-        {
-            "logo": "/images/client/every.webp",
-            "tags": [
-                "Design",
-                "Coding"
-            ],
-            "title": "Every - Back Office Management",
-            "technologies": [
-                "HTML, CSS, Bootstrap",
-                "Webflow"
-            ],
-            "link": "https://every.io/",
-            "desktopImage": "/images/portfolio/portfolio-wide-6.webp",
-            "mobileImage": "/images/portfolio/portfolio-wide-6a.webp",
-            "bgClass": "bg-gradient4",
-            "portfolioImg": "/images/portfolio/portfolio-wide-6.webp",
-            "sortTitle": "Every",
-            "slug": "every",
-            "images": [
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/m-wise.webp"
-            ],
-            "service": "web-portal-development"
-        },
-        {
             "logo": "/images/client/pilim.webp",
             "tags": [
-                "Design",
-                "Coding"
+                "SaaS",
+                "Web Portal"
             ],
-            "title": "Pilim - HR Management System",
+            "title": "Pilim - AI Back Office Platform",
             "technologies": [
-                "HTML, CSS, Bootstrap",
-                "Angular"
+                "Angular",
+                "HTML, CSS, Bootstrap"
             ],
-            "link": "https://www.pilim.net/",
-            "desktopImage": "/images/portfolio/portfolio-wide-7.webp",
+            "link": "https://www.pilim.net/en-gb/",
+            "desktopImage": "/images/portfolio/pilim/01-cover.webp",
             "mobileImage": "/images/portfolio/portfolio-wide-7a.webp",
             "bgClass": "bg-gradient4",
-            "portfolioImg": "/images/portfolio/portfolio-wide-7.webp",
+            "portfolioImg": "/images/portfolio/pilim/card.webp",
             "sortTitle": "Pilim",
             "slug": "pilim",
-            "images": [
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/m-wise.webp",
-                "/images/portfolio/m-wise.webp"
+            "service": "saas-development",
+            "description": "Pilim is an AI back office for small businesses in the UK and Europe. It reads invoices and expenses, prepares VAT returns, reconciles the bank and runs HR, payroll and working time, all in one platform. It needed a clean, fast interface that makes a lot of functionality simple for busy business owners.",
+            "approach": [
+                "Built the whole Angular front end for the platform",
+                "Every module: invoices and expenses, bank reconciliation, VAT and reports, HR, payroll and working time, assets and contracts",
+                "Designed approval-first flows, so users review what the AI prepared and approve in one click",
+                "Made every screen responsive on desktop and mobile"
             ],
-            "service": "saas-development"
+            "outcome": "A complete back-office platform small businesses run day to day, with finance, HR and compliance in one place and every decision a click away.",
+            "gallery": [
+                {
+                    "src": "/images/portfolio/pilim/02-modules.webp",
+                    "alt": "Pilim product modules, finance and HR pages"
+                },
+                {
+                    "src": "/images/portfolio/pilim/03-workflows.webp",
+                    "alt": "Pilim bank reconciliation and VAT return screens"
+                },
+                {
+                    "src": "/images/portfolio/pilim/04-mobile.webp",
+                    "alt": "Pilim on mobile"
+                },
+                {
+                    "src": "/images/portfolio/pilim/05-case-study.webp",
+                    "alt": "Pilim case study summary"
+                }
+            ]
         }
     ]
 }
