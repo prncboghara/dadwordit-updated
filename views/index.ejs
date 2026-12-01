@@ -27,12 +27,13 @@
           </div>
 
           <h1 class="hero-title">
-            We build <em>web portals</em> and Shopify products that scale.
+            We build and rescue <em>Shopify stores</em> and SaaS products.
           </h1>
 
           <p class="hero-sub">
-            Senior-led team. AI-accelerated delivery. Custom code, no templates.
-            For startups and product companies in the US, UK, Canada, Australia, Europe and the Gulf.
+            A senior team of 6, building since 2020. Custom code, no templates, and we finish
+            what other teams left half-built. For brands and product companies in Australia,
+            Canada, Europe, Israel, the UK and the US.
           </p>
 
           <div class="hero-proof">
@@ -40,54 +41,74 @@
           </div>
 
           <div class="hero-ctas">
+            <a href="/lets-talk" class="btn-primary btn-lg">Book a Free Call</a>
             <a href="/our-work" class="btn-outline btn-lg">See Our Work</a>
-            <a href="/contact-us" class="btn-primary btn-lg">Start a Project</a>
           </div>
 
           <div class="hero-tags">
-            <span class="hero-tag">&#9889; Shopify Partner</span>
-            <span class="hero-tag">&#9679; Node.js</span>
-            <span class="hero-tag">&#9679; React &amp; Next.js</span>
-            <span class="hero-tag">&#9889; AI-Powered</span>
-            <span class="hero-tag">&#9679; 5+ Years</span>
+            <span class="hero-tag">&#9679; Shopify Partner</span>
+            <span class="hero-tag">&#9679; Next.js &amp; React</span>
+            <span class="hero-tag">&#9679; Node.js &amp; Laravel</span>
+            <span class="hero-tag">&#9679; Since 2020</span>
           </div>
         </div>
       </div>
 
-      <!-- Right: terminal visual -->
+      <!-- Right: start-here panel -->
       <div class="col-lg-6">
-        <div class="hero-visual mt-5 mt-lg-0" style="position:relative">
-          <!-- Floating badges -->
-          <div class="floating-badge badge-a">
-            <span style="width:8px;height:8px;border-radius:50%;background:#28c840;display:inline-block"></span>
-            Shopify Partner
-          </div>
-          <div class="floating-badge badge-b">
-            &#9889; AI-Enhanced Dev
-          </div>
-          <div class="floating-badge badge-c">
-            &#10003; Senior Engineers Only
-          </div>
-
-          <div class="terminal-window">
-            <div class="terminal-bar">
-              <span class="terminal-dot td-red"></span>
-              <span class="terminal-dot td-yellow"></span>
-              <span class="terminal-dot td-green"></span>
-              <span class="terminal-title">dadwordit ~ project-build</span>
+        <div class="hero-visual mt-5 mt-lg-0">
+          <div class="hero-paths">
+            <div class="hero-paths-head">
+              <p class="hero-paths-title">What do you need?</p>
+              <p class="hero-paths-sub">Pick a path to see pricing, timeline and similar work.</p>
             </div>
-            <div class="terminal-body">
-              <span class="t-line"><span class="t-comment"># Dadword IT &mdash; Stack v2.0</span></span>
-              <span class="t-line">&nbsp;</span>
-              <span class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">npx create-dadword-app</span></span>
-              <span class="t-line">&nbsp;</span>
-              <span class="t-line"><span class="t-key">framework</span>  <span class="t-val">=&gt;</span> <span class="t-str">"<span id="t-rotating">Next.js</span>"</span></span>
-              <span class="t-line"><span class="t-key">database</span>   <span class="t-val">=&gt;</span> <span class="t-str">"Prisma + Supabase"</span></span>
-              <span class="t-line"><span class="t-key">ecommerce</span>  <span class="t-val">=&gt;</span> <span class="t-str">"Shopify API"</span></span>
-              <span class="t-line"><span class="t-key">ai_assist</span>  <span class="t-val">=&gt;</span> <span class="t-str">"Cursor + Claude"</span></span>
-              <span class="t-line">&nbsp;</span>
-              <span class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">npm run build &amp;&amp; deploy</span></span>
-              <span class="t-line"><span class="t-str">&#10003; Production ready.</span></span>
+
+            <%
+              var paths = [
+                { href: '/shopify-app-development', title: 'A Shopify store that sells',
+                  desc: 'New store, redesign, configurator or custom app.',
+                  price: 'From $5,000', time: '3–6 weeks',
+                  ex: 'The Psycle', exHref: '/portfolio/the-psycle', img: '/images/portfolio/the-psycle/card.webp' },
+                { href: '/saas-development', title: 'A SaaS product or MVP',
+                  desc: 'Front end, back end and admin, from idea to launch.',
+                  price: 'From $5,000', time: '8–14 weeks',
+                  ex: 'Pilim', exHref: '/portfolio/pilim', img: '/images/portfolio/pilim/card.webp' },
+                { href: '/contact-us?offer=rescue-review#contact-form', title: 'Rescue a stuck project',
+                  desc: 'Half-built, buggy or abandoned by the last team.',
+                  price: 'Free code review', time: 'plan in 48 hours',
+                  ex: 'EdenQR', exHref: '/portfolio/edenqr', img: '/images/portfolio/edenqr/card.webp' }
+              ];
+            %>
+            <ul class="hero-paths-list">
+              <% paths.forEach(function(p) { %>
+              <li class="hero-path">
+                <a class="hero-path-main" href="<%= p.href %>">
+                  <span class="hero-path-text">
+                    <span class="hero-path-title"><%= p.title %></span>
+                    <span class="hero-path-desc"><%= p.desc %></span>
+                    <span class="hero-path-meta"><strong><%= p.price %></strong> &middot; <%= p.time %></span>
+                  </span>
+                  <span class="hero-path-arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <a class="hero-path-ex" href="<%= p.exHref %>">
+                  <img src="<%= p.img %>" alt="" width="64" height="36" loading="eager" />
+                  <span>See <%= p.ex %> case study</span>
+                </a>
+              </li>
+              <% }); %>
+            </ul>
+
+            <figure class="hero-paths-quote">
+              <blockquote>&ldquo;&hellip;from the very first moment it was clear that he&rsquo;s a true professional.&rdquo;</blockquote>
+              <figcaption>
+                <span class="hero-paths-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                Eden Q. &middot; Review on Upwork
+              </figcaption>
+            </figure>
+
+            <div class="hero-paths-foot">
+              <span><span class="hero-paths-dot"></span> Shopify Partner</span>
+              <span>Reply within 24 hours</span>
             </div>
           </div>
         </div>
@@ -102,7 +123,7 @@
      ========================================================= -->
 <section class="logos-section">
   <div class="dw-container">
-    <p class="logos-label">Trusted by product teams &amp; startups across 4 countries</p>
+    <p class="logos-label">Trusted by brands and product teams in Australia, Canada, Europe, Israel, the UK and the US</p>
 
     <div class="logos-marquee-wrap">
       <div class="logos-marquee">
@@ -118,10 +139,10 @@
     </div>
 
     <div class="trust-badges">
-      <% if (upwork) { %><span class="trust-badge"><span class="trust-badge-dot"></span> <%= upwork.badge %> on Upwork</span><% } %>
+      <% if (upwork) { %><a class="trust-badge" href="<%= upwork.profileUrl %>" target="_blank" rel="noopener"><span class="trust-badge-dot"></span> <%= upwork.badge %> on Upwork</a><% } %>
       <% if (clutch) { %><a class="trust-badge" href="<%= clutch.profileUrl %>" target="_blank" rel="noopener"><span class="trust-badge-dot"></span> <%= clutch.rating %>&#9733; on Clutch</a><% } %>
       <span class="trust-badge"><span class="trust-badge-dot"></span> Shopify Partner</span>
-      <span class="trust-badge"><span class="trust-badge-dot"></span> 5+ Years in Business</span>
+      <span class="trust-badge"><span class="trust-badge-dot"></span> Building since 2020</span>
       <span class="trust-badge"><span class="trust-badge-dot"></span> 50+ Projects Delivered</span>
     </div>
   </div>
@@ -145,43 +166,43 @@
 
       <!-- 1 -->
       <div class="service-card reveal reveal-d1">
-        <div class="service-icon">&#127760;</div>
-        <h3>Custom Web Portals</h3>
-        <p>B2B SaaS dashboards, client portals, internal tools. Built with React or Next.js, designed for performance at scale.</p>
-        <a href="/web-portal-development" class="service-link">Learn More &rarr;</a>
+        <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L22 7H6"/></svg></div>
+        <h3>Shopify Store Development</h3>
+        <p>Premium Shopify stores, product configurators with live pricing, custom apps and theme work, built mobile-first and editable by your team.</p>
+        <a href="/shopify-app-development" class="service-link">Learn More &rarr;</a>
       </div>
 
       <!-- 2 -->
       <div class="service-card reveal reveal-d2">
-        <div class="service-icon">&#128722;</div>
-        <h3>Shopify App Development</h3>
-        <p>Custom Shopify apps, theme extensions, and Hydrogen storefronts that go beyond what the app store offers.</p>
-        <a href="/shopify-app-development" class="service-link">Learn More &rarr;</a>
-      </div>
-
-      <!-- 3 -->
-      <div class="service-card reveal reveal-d3">
-        <div class="service-icon">&#128640;</div>
+        <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div>
         <h3>SaaS Product Engineering</h3>
-        <p>End-to-end product builds, from lean MVP to enterprise scale. Node.js, Prisma, Supabase, clean architecture.</p>
+        <p>From lean MVP to full platform: Next.js, Angular, Node.js and Laravel front ends and back ends, with admin panels your team can run.</p>
         <a href="/saas-development" class="service-link">Learn More &rarr;</a>
       </div>
 
+      <!-- 3 -->
+      <div class="service-card service-card-featured reveal reveal-d3">
+        <span class="service-badge">Our specialty</span>
+        <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6Z"/></svg></div>
+        <h3>Project Rescue &amp; Modernization</h3>
+        <p>Inherited a half-built or buggy app? We audit the code, fix what blocks launch and finish the job, like we did for EdenQR.</p>
+        <a href="/legacy-modernization" class="service-link">Learn More &rarr;</a>
+      </div>
+
       <!-- 4 -->
-      <div class="service-card service-card-featured reveal reveal-d1">
-        <span class="service-badge">&#9889; New</span>
-        <div class="service-icon">&#129302;</div>
-        <h3>AI-Enhanced Development</h3>
-        <p>We use Cursor + Claude in our daily engineering workflow, not as a shortcut, but as a force multiplier. Senior quality, faster timeline.</p>
-        <a href="/ai-development" class="service-link">Learn More &rarr;</a>
+      <div class="service-card reveal reveal-d1">
+        <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></div>
+        <h3>Custom Web Portals</h3>
+        <p>Client portals, admin dashboards and internal tools with roles and permissions, built with React or Next.js for performance at scale.</p>
+        <a href="/web-portal-development" class="service-link">Learn More &rarr;</a>
       </div>
 
       <!-- 5 -->
       <div class="service-card reveal reveal-d2">
-        <div class="service-icon">&#128260;</div>
-        <h3>Legacy Modernization</h3>
-        <p>Redesign and re-architect aging codebases. Improve performance, security, and UX without starting from scratch.</p>
-        <a href="/legacy-modernization" class="service-link">Learn More &rarr;</a>
+        <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg></div>
+        <h3>AI Features &amp; Integrations</h3>
+        <p>Add AI where it saves time or money: document reading, chatbots, voice agents and workflow automation inside your product.</p>
+        <a href="/ai-development" class="service-link">Learn More &rarr;</a>
       </div>
 
       <!-- 6 — mini CTA -->
@@ -284,6 +305,8 @@
   </div>
 </section>
 
+<%- include('partials/pricing') %>
+
 <!-- =========================================================
      TESTIMONIALS
      ========================================================= -->
@@ -299,7 +322,7 @@
 
     <div class="testi-grid">
       <% testimonials.forEach(function(t, i) { %>
-      <div class="testi-card reveal reveal-d<%= i + 1 %>">
+      <div class="testi-card reveal reveal-d<%= (i % 3) + 1 %>">
         <div class="t-stars">
           <span class="t-star">&#9733;</span>
           <span class="t-star">&#9733;</span>
@@ -316,9 +339,9 @@
           <% } %>
           <div>
             <p class="t-name"><%= t.name %></p>
-            <p class="t-role"><%= t.role %>, <%= t.location %></p>
+            <p class="t-role"><%= [t.role, t.location].filter(Boolean).join(', ') %></p>
             <% if (t.sourceUrl) { %>
-            <a class="t-verified" href="<%= t.sourceUrl %>" target="_blank" rel="noopener">&#10003; Verified review on <%= t.source %></a>
+            <a class="t-verified" href="<%= t.sourceUrl %>" target="_blank" rel="noopener">&#10003; <%= t.source === 'Upwork' ? 'Review on Upwork' : 'Verified review on ' + t.source %></a>
             <% } %>
           </div>
         </div>
@@ -341,29 +364,24 @@
   <div class="dw-container">
     <div class="stats-row">
       <div class="stat-item reveal">
-        <span class="stat-icon">&#128197;</span>
-        <span class="stat-number stat-counter" data-target="5" data-suffix="+">5+</span>
+        <span class="stat-number stat-counter" data-target="6">6</span>
         <span class="stat-label">Years in Business</span>
       </div>
       <div class="stat-item reveal reveal-d1">
-        <span class="stat-icon">&#128640;</span>
         <span class="stat-number stat-counter" data-target="50" data-suffix="+">50+</span>
         <span class="stat-label">Projects Delivered</span>
       </div>
       <div class="stat-item reveal reveal-d2">
-        <span class="stat-icon">&#127760;</span>
         <span class="stat-number stat-counter" data-target="20" data-suffix="+">20+</span>
         <span class="stat-label">Happy Clients</span>
       </div>
       <div class="stat-item reveal reveal-d3">
-        <span class="stat-icon">&#127988;</span>
-        <span class="stat-number stat-counter" data-target="4">4</span>
+        <span class="stat-number stat-counter" data-target="6" data-suffix="+">6+</span>
         <span class="stat-label">Countries Served</span>
       </div>
       <div class="stat-item reveal reveal-d4">
-        <span class="stat-icon">&#9889;</span>
-        <span class="stat-number">AI</span>
-        <span class="stat-label">Assisted Since 2024</span>
+        <span class="stat-number"><%= upwork ? upwork.jobSuccess : '100%' %></span>
+        <span class="stat-label">Job Success on Upwork</span>
       </div>
     </div>
   </div>
@@ -383,7 +401,7 @@
           <h2 class="reveal reveal-d1">Boutique agency.<br>Senior engineers.<br><em>AI-accelerated</em> delivery.</h2>
           <p class="reveal reveal-d2">
             Dadword IT is a custom SaaS and web development agency helping startups
-            and scale-ups in the US, UK, Canada, Australia, Europe and the Gulf turn ideas into reliable,
+            and scale-ups in Australia, Canada, Europe, Israel, the UK and the US turn ideas into reliable,
             scalable digital products.
           </p>
           <p class="reveal reveal-d2">
@@ -498,7 +516,7 @@
 <%- include('partials/footer', { recent_blogs: recent_blogs }) %>
 
 <!-- Scripts -->
-<script src="/js/dadword.js?v=4.8" defer></script>
+<script src="/js/dadword.js?v=4.9" defer></script>
 
 </body>
 </html>

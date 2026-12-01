@@ -4,7 +4,7 @@
   "formType": "saas",
   "seo": {
     "title": "SaaS Development Company | SaaS MVP Development | Dadword IT",
-    "description": "SaaS development from MVP to scale: multi-tenant architecture, Stripe billing, auth and dashboards. For startups in the US, UK, Canada, Australia, EU & Gulf.",
+    "description": "SaaS development from MVP to scale: multi-tenant architecture, Stripe billing, auth and dashboards. For startups in the US, UK, Canada, Australia, EU & Israel.",
     "keywords": "SaaS development company, SaaS MVP development, SaaS product development agency, multi-tenant SaaS development, Next.js SaaS developers, Node.js SaaS development",
     "ogTitle": "SaaS & MVP Development | Dadword IT",
     "ogDescription": "From MVP to scale: SaaS products with multi-tenant architecture, billing and dashboards, built by a senior team.",
@@ -14,7 +14,7 @@
   "hero": {
     "label": "SaaS Development",
     "h1": "From MVP to <em>paying customers.</em>",
-    "sub": "We design, build and launch SaaS products for founders and product teams: the architecture, billing and admin that make a product work as a business. A senior team for startups in the US, UK, Canada, Australia, Europe and the Gulf.",
+    "sub": "We design, build and launch SaaS products for founders and product teams: the architecture, billing and admin that make a product work as a business. A senior team for startups in Australia, Canada, Europe, Israel, the UK and the US.",
     "cta": "Get a SaaS Quote",
     "asideTitle": "What every SaaS needs",
     "aside": [

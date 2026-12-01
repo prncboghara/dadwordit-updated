@@ -1,0 +1,78 @@
+<%
+  /* Engagement models with starting prices, plus free offers.
+     Usage: include('partials/pricing', { heading: true }) */
+  var showHeading = (typeof heading === 'undefined') ? true : heading;
+%>
+<section class="pricing-section dw-section" id="pricing">
+  <div class="dw-container">
+    <% if (showHeading) { %>
+    <div class="pricing-header">
+      <span class="section-label reveal">Pricing</span>
+      <h2 class="reveal reveal-d1">Clear prices, <em>no surprises.</em></h2>
+      <p class="section-sub reveal reveal-d2">
+        Every project starts with a written proposal: scope, timeline and a fixed price or a clear rate.
+        Send us your brief and we'll reply with an estimate within 24 hours.
+      </p>
+    </div>
+    <% } %>
+
+    <div class="pricing-grid">
+      <div class="pricing-card reveal reveal-d1">
+        <p class="pricing-kicker">Fixed-scope project</p>
+        <p class="pricing-price">From <strong>$5,000</strong></p>
+        <p class="pricing-desc">A defined build with a fixed price: a Shopify store, an MVP, a portal or a rescue.</p>
+        <ul class="pricing-list">
+          <li>Written proposal before work starts</li>
+          <li>Milestone payments</li>
+          <li>30 days of post-launch fixes</li>
+        </ul>
+      </div>
+      <div class="pricing-card pricing-card-featured reveal reveal-d2">
+        <p class="pricing-kicker">Dedicated developer</p>
+        <p class="pricing-price">From <strong>$3,000</strong><span>/month</span></p>
+        <p class="pricing-desc">A senior engineer working on your product full-time, inside your tools and process.</p>
+        <ul class="pricing-list">
+          <li>Weekly updates and demos</li>
+          <li>Scale up or down monthly</li>
+          <li>Ideal for agencies and SaaS teams</li>
+        </ul>
+      </div>
+      <div class="pricing-card reveal reveal-d3">
+        <p class="pricing-kicker">Hourly</p>
+        <p class="pricing-price"><strong>$30&ndash;45</strong><span>/hour</span></p>
+        <p class="pricing-desc">For fixes, features and ongoing support on an existing site or app.</p>
+        <ul class="pricing-list">
+          <li>Billed for hours worked</li>
+          <li>Time reports with every invoice</li>
+          <li>No minimum commitment</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pricing-cta reveal">
+      <a href="/get-a-quote" class="btn-primary btn-lg">Get a Quote in 24 Hours</a>
+      <a href="/lets-talk" class="btn-outline btn-lg">Book a Free Call</a>
+    </div>
+
+    <div class="offers">
+      <p class="offers-label reveal">Not ready to commit? Start free.</p>
+      <div class="offers-grid">
+        <a class="offer-card reveal reveal-d1" href="/contact-us?offer=shopify-audit#contact-form">
+          <span class="offer-title">Free Shopify store audit</span>
+          <span class="offer-desc">We review your store's speed, mobile UX and checkout flow, and send a written list of fixes.</span>
+          <span class="offer-link">Request an audit &rarr;</span>
+        </a>
+        <a class="offer-card reveal reveal-d2" href="/contact-us?offer=rescue-review#contact-form">
+          <span class="offer-title">Free project rescue review</span>
+          <span class="offer-desc">Stuck with a half-built or buggy app? We review the code within 48 hours and send you a plan.</span>
+          <span class="offer-link">Request a review &rarr;</span>
+        </a>
+        <a class="offer-card reveal reveal-d3" href="/lets-talk">
+          <span class="offer-title">Free 30-minute discovery call</span>
+          <span class="offer-desc">Talk through your idea with a senior engineer. No commitment, no sales pitch.</span>
+          <span class="offer-link">Book a call &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
