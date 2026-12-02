@@ -8,20 +8,6 @@
       "height": 100
     },
     {
-      "image": "/images/client/c-atralia.svg",
-      "alt": "Atralia",
-      "delay": ".4s",
-      "width": 97,
-      "height": 100
-    },
-    {
-      "image": "/images/client/c-greet-eat.svg",
-      "alt": "Greet Eat",
-      "delay": "6s",
-      "width": 100,
-      "height": 100
-    },
-    {
       "image": "/images/client/c-toxin-dodger.svg",
       "alt": "Toxin Dodger",
       "delay": "8s",

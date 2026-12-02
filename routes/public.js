@@ -123,15 +123,15 @@ const OUR_WORK_FAQ_SCHEMA = {
             name: 'What kinds of projects are in the Dadword IT portfolio?',
             acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Our portfolio includes Shopify apps, custom B2B web portals, and SaaS products. Each case study covers the problem, stack, and measurable outcome.'
+                text: 'Our portfolio includes SaaS products, Shopify stores and configurators, and custom B2B web portals. Each case study covers the problem, stack, and measurable outcome.'
             }
         },
         {
             '@type': 'Question',
-            name: 'Do you build custom Shopify apps or only themes?',
+            name: 'Do you build Shopify themes, apps or both?',
             acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'We specialise in custom Shopify apps and theme extensions, not template reskins.'
+                text: 'Both. Most of our Shopify work is custom themes and product configurators, such as The Psycle\'s live-pricing sauna configurator and Toxin Dodger\'s custom theme. When a store needs logic a theme can\'t handle, we build a custom app. Every build is custom, not a reskinned template.'
             }
         },
         {
@@ -158,7 +158,7 @@ router.get('/', async (req, res) => {
     res.render('index', {
         recent_blogs: recent_blogs,
         portfolioItems: getData('portfolio-config.json').portfolioItems,
-        testimonials: getData('testimonial-config.json').testimonials,
+        testimonials: getData('testimonial-config.json').testimonials.filter(t => t.homepage !== false),
         caseStudies: getData('case-studies-config.json').caseStudies,
         clients: getData('client-config.json').clients,
         ...SEO_CONFIG.index,
@@ -173,6 +173,9 @@ router.get('/portfolio/customer-story', (req, res) => res.redirect(301, '/our-wo
 ['greeteat', 'lumity', 'organizm', 'every'].forEach(slug =>
     router.get(`/portfolio/${slug}`, (req, res) => res.redirect(301, '/our-work'))
 );
+
+// Perfume Online moved to a hyphenated slug
+router.get('/portfolio/perfumeonline', (req, res) => res.redirect(301, '/portfolio/perfume-online'));
 
 router.get('/portfolio/:slug', async (req, res) => {
     const slug = req.params.slug;

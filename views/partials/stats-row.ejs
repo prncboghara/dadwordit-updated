@@ -1,0 +1,32 @@
+<%
+  // Only numbers a buyer can check: Upwork figures come from data/upwork-config.json.
+  var u = (typeof upwork !== 'undefined' && upwork) ? upwork : null;
+%>
+<section class="stats-section">
+  <div class="dw-container">
+    <div class="stats-row">
+      <div class="stat-item reveal">
+        <span class="stat-number stat-counter" data-target="6">6</span>
+        <span class="stat-label">Years in Business</span>
+      </div>
+      <% if (u) { %>
+      <div class="stat-item reveal reveal-d1">
+        <span class="stat-number stat-counter" data-target="<%= u.reviews %>"><%= u.reviews %></span>
+        <span class="stat-label"><%= u.rating %>&#9733; Upwork Reviews</span>
+      </div>
+      <div class="stat-item reveal reveal-d2">
+        <span class="stat-number"><%= u.hours %></span>
+        <span class="stat-label">Hours on Upwork</span>
+      </div>
+      <% } %>
+      <div class="stat-item reveal reveal-d3">
+        <a href="/our-work" class="stat-number stat-counter" data-target="8" style="color:inherit;text-decoration:none">8</a>
+        <span class="stat-label">Case Studies</span>
+      </div>
+      <div class="stat-item reveal reveal-d4">
+        <span class="stat-number"><%= u ? u.jobSuccess : '100%' %></span>
+        <span class="stat-label">Job Success on Upwork</span>
+      </div>
+    </div>
+  </div>
+</section>
