@@ -182,5 +182,9 @@
     "label": "Start Your Store",
     "h2": "Tell us what your store <em>needs to do.</em>",
     "p": "Send your store link or the product you want to configure. We'll reply within 24 hours with how we'd build it on Shopify."
+  },
+  "pricing": {
+    "from": "$2,000",
+    "desc": "Product configurators from $2,000. Full Shopify stores and redesigns from $4,000. Fixed price, agreed in writing."
   }
 }
