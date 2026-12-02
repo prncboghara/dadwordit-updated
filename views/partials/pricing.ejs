@@ -2,6 +2,8 @@
   /* Engagement models with starting prices, plus free offers.
      Usage: include('partials/pricing', { heading: true }) */
   var showHeading = (typeof heading === 'undefined') ? true : heading;
+  // Optional per-page override for the fixed-scope card, e.g. { from: '$2,000', desc: '...' }
+  var fx = (typeof fixed !== 'undefined' && fixed) ? fixed : null;
 %>
 <section class="pricing-section dw-section" id="pricing">
   <div class="dw-container">
@@ -19,8 +21,8 @@
     <div class="pricing-grid">
       <div class="pricing-card reveal reveal-d1">
         <p class="pricing-kicker">Fixed-scope project</p>
-        <p class="pricing-price">From <strong>$4,000</strong></p>
-        <p class="pricing-desc">A defined build with a fixed price: a Shopify store, an MVP, a portal or a rescue.</p>
+        <p class="pricing-price">From <strong><%= fx ? fx.from : '$4,000' %></strong></p>
+        <p class="pricing-desc"><%= fx ? fx.desc : 'A defined build with a fixed price: a Shopify store, an MVP, a portal or a rescue.' %></p>
         <ul class="pricing-list">
           <li>Written proposal before work starts</li>
           <li>Milestone payments</li>
