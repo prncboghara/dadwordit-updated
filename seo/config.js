@@ -29,7 +29,7 @@ const SEO_CONFIG = {
                     '@id': `${SITE}/#localbusiness`,
                     name: 'Dadword IT',
                     alternateName: 'Dadword IT - Web Portal & Shopify Development Agency',
-                    description: 'Dadword IT is a senior-led web development agency building custom web portals, Shopify apps, and SaaS products with AI-enhanced engineering workflows.',
+                    description: 'Dadword IT is a senior-led web development agency building custom web portals, Shopify stores, and SaaS products with AI-enhanced engineering workflows.',
                     url: SITE,
                     logo: LOGO,
                     image: OG_IMAGE,
@@ -60,7 +60,7 @@ const SEO_CONFIG = {
                                 itemOffered: {
                                     '@type': 'Service',
                                     name: 'Shopify App Development',
-                                    description: 'Custom Shopify apps, theme extensions, and Hydrogen storefronts'
+                                    description: 'Custom Shopify stores, product configurators, themes and apps'
                                 }
                             },
                             {
@@ -93,13 +93,13 @@ const SEO_CONFIG = {
     about: {
         title: 'About Dadword IT | Boutique Senior-Led Web Development Agency',
         meta: {
-            description: 'Dadword IT is a boutique, senior-led web development agency building custom web portals, Shopify apps, and SaaS products. AI-enhanced engineering since 2024.',
+            description: 'Dadword IT is a boutique, senior-led web development agency building custom web portals, Shopify stores, and SaaS products. AI-enhanced engineering since 2024.',
             keywords: 'about Dadword IT, boutique web development agency, senior web developers, AI-enhanced development agency',
             author: 'Dadword IT'
         },
         og: {
             title: 'About Dadword IT | Boutique Senior-Led Web Development Agency',
-            description: 'A lean, senior-led engineering team building web portals, Shopify apps, and SaaS products. AI-enhanced since 2024.',
+            description: 'A lean, senior-led engineering team building web portals, Shopify stores, and SaaS products. AI-enhanced since 2024.',
             image: OG_IMAGE,
             url: `${SITE}/about`,
             type: 'website'
@@ -107,7 +107,7 @@ const SEO_CONFIG = {
         twitter: {
             card: 'summary_large_image',
             title: 'About Dadword IT | Boutique Senior-Led Web Development Agency',
-            description: 'A lean, senior-led engineering team building web portals, Shopify apps, and SaaS products. AI-enhanced since 2024.',
+            description: 'A lean, senior-led engineering team building web portals, Shopify stores, and SaaS products. AI-enhanced since 2024.',
             image: OG_IMAGE
         },
         schema: {
@@ -118,7 +118,7 @@ const SEO_CONFIG = {
                 '@id': `${SITE}/about`
             },
             name: 'About Dadword IT',
-            description: 'Learn about Dadword IT, a boutique senior-led web development agency building custom web portals, Shopify apps, and SaaS products.',
+            description: 'Learn about Dadword IT, a boutique senior-led web development agency building custom web portals, Shopify stores, and SaaS products.',
             publisher: {
                 '@type': 'Organization',
                 name: 'Dadword IT',
@@ -128,23 +128,23 @@ const SEO_CONFIG = {
         canonical: `${SITE}/about`
     },
     service: {
-        title: 'Web Portals, Shopify Apps & SaaS Services | Dadword IT',
+        title: 'Web Portals, Shopify Stores & SaaS Services | Dadword IT',
         meta: {
             description: 'Custom web portal development, Shopify app development, SaaS product engineering, and AI-enhanced development services. Senior engineers, faster delivery.',
             keywords: 'custom web portal development, Shopify app development, SaaS engineering, AI-assisted development agency, Node.js Next.js Shopify agency',
             author: 'Dadword IT'
         },
         og: {
-            title: 'Web Portals, Shopify Apps & SaaS Services | Dadword IT',
-            description: 'Specialist services: custom web portals, Shopify apps, SaaS product engineering, and AI-enhanced development. Senior-led, boutique agency.',
+            title: 'Web Portals, Shopify Stores & SaaS Services | Dadword IT',
+            description: 'Specialist services: custom web portals, Shopify stores and configurators, SaaS product engineering, and AI-enhanced development. Senior-led, boutique agency.',
             image: OG_IMAGE,
             url: `${SITE}/service`,
             type: 'website'
         },
         twitter: {
             card: 'summary_large_image',
-            title: 'Web Portals, Shopify Apps & SaaS Services | Dadword IT',
-            description: 'Custom web portals, Shopify apps, SaaS product engineering, and AI-enhanced development. Senior-led, boutique agency.',
+            title: 'Web Portals, Shopify Stores & SaaS Services | Dadword IT',
+            description: 'Custom web portals, Shopify stores and configurators, SaaS product engineering, and AI-enhanced development. Senior-led, boutique agency.',
             image: OG_IMAGE
         },
         schema: {
@@ -175,7 +175,7 @@ const SEO_CONFIG = {
                         itemOffered: {
                             '@type': 'Service',
                             name: 'Shopify App Development',
-                            description: 'Custom Shopify apps, theme extensions, and Hydrogen storefronts.'
+                            description: 'Custom Shopify stores, product configurators, themes and apps.'
                         }
                     },
                     {
@@ -208,7 +208,7 @@ const SEO_CONFIG = {
         },
         og: {
             title: 'White-Label Development Partner for Agencies | Dadword IT',
-            description: 'Your brand. Our engineers. White-label web portals, Shopify apps and SaaS builds for agencies and consultancies.',
+            description: 'Your brand. Our engineers. White-label web portals, Shopify stores and SaaS builds for agencies and consultancies.',
             image: OG_IMAGE,
             url: `${SITE}/white-label`,
             type: 'website'
@@ -216,7 +216,7 @@ const SEO_CONFIG = {
         twitter: {
             card: 'summary_large_image',
             title: 'White-Label Development Partner for Agencies | Dadword IT',
-            description: 'Your brand. Our engineers. White-label web portals, Shopify apps and SaaS builds for agencies.',
+            description: 'Your brand. Our engineers. White-label web portals, Shopify stores and SaaS builds for agencies.',
             image: OG_IMAGE
         },
         schema: {
@@ -239,30 +239,30 @@ const SEO_CONFIG = {
         canonical: `${SITE}/white-label`
     },
     our_work: {
-        title: 'Shopify Apps, Web Portals & SaaS Portfolio | Dadword IT',
+        title: 'SaaS, Shopify Store & Web Portal Portfolio | Dadword IT',
         meta: {
-            description: 'Explore Shopify apps, custom web portals, and SaaS case studies by Dadword IT. Real products with measurable outcomes for growth teams — view the portfolio.',
+            description: 'Explore SaaS, Shopify store and configurator, and web portal case studies by Dadword IT. Real products with measurable outcomes for growth teams — view the portfolio.',
             keywords: 'Shopify app portfolio, web portal case studies, SaaS development portfolio, Dadword IT work',
             author: 'Dadword IT'
         },
         og: {
-            title: 'Shopify Apps, Web Portals & SaaS Portfolio | Dadword IT',
-            description: 'Explore Shopify apps, custom web portals, and SaaS case studies by Dadword IT. Real products, measurable outcomes.',
+            title: 'SaaS, Shopify Store & Web Portal Portfolio | Dadword IT',
+            description: 'Explore SaaS, Shopify store and configurator, and web portal case studies by Dadword IT. Real products, measurable outcomes.',
             image: OG_IMAGE,
             url: `${SITE}/our-work`,
             type: 'website'
         },
         twitter: {
             card: 'summary_large_image',
-            title: 'Shopify Apps, Web Portals & SaaS Portfolio | Dadword IT',
-            description: 'Explore Shopify apps, custom web portals, and SaaS case studies by Dadword IT. Real products, measurable outcomes.',
+            title: 'SaaS, Shopify Store & Web Portal Portfolio | Dadword IT',
+            description: 'Explore SaaS, Shopify store and configurator, and web portal case studies by Dadword IT. Real products, measurable outcomes.',
             image: OG_IMAGE
         },
         schema: {
             '@context': 'https://schema.org',
             '@type': 'ItemList',
             name: 'Web Development Portfolio',
-            description: 'A showcase of Shopify apps, web portals, and SaaS products built by Dadword IT.',
+            description: 'A showcase of SaaS products, Shopify stores and web portals built by Dadword IT.',
             url: `${SITE}/our-work`,
             areaServed: AREA_SERVED,
             itemListElement: []
@@ -272,13 +272,13 @@ const SEO_CONFIG = {
     blog: {
         title: 'Web Portals, Shopify & SaaS Insights | Dadword IT Blog',
         meta: {
-            description: 'Expert insights on Shopify apps, web portals, and SaaS MVPs from Dadword IT. Practical guides for founders and product teams. Start reading the blog.',
+            description: 'Expert insights on SaaS MVPs, Shopify stores and web portals from Dadword IT. Practical guides for founders and product teams. Start reading the blog.',
             keywords: 'Shopify app development blog, web portal tips, SaaS MVP guides, Dadword IT blog',
             author: 'Dadword IT'
         },
         og: {
             title: 'Web Portals, Shopify & SaaS Insights | Dadword IT Blog',
-            description: 'Expert insights on Shopify apps, web portals, and SaaS MVPs from Dadword IT. Practical guides for founders and product teams.',
+            description: 'Expert insights on SaaS MVPs, Shopify stores and web portals from Dadword IT. Practical guides for founders and product teams.',
             image: OG_IMAGE,
             url: `${SITE}/blog`,
             type: 'website'
@@ -286,14 +286,14 @@ const SEO_CONFIG = {
         twitter: {
             card: 'summary_large_image',
             title: 'Web Portals, Shopify & SaaS Insights | Dadword IT Blog',
-            description: 'Expert insights on Shopify apps, web portals, and SaaS MVPs from Dadword IT. Practical guides for founders and product teams.',
+            description: 'Expert insights on SaaS MVPs, Shopify stores and web portals from Dadword IT. Practical guides for founders and product teams.',
             image: OG_IMAGE
         },
         schema: {
             '@context': 'https://schema.org',
             '@type': 'Blog',
             name: 'Dadword IT Blog',
-            description: 'Expert insights on Shopify apps, web portals, and SaaS product development from Dadword IT.',
+            description: 'Expert insights on SaaS product development, Shopify stores and web portals from Dadword IT.',
             url: `${SITE}/blog`,
             blogPost: []
         },
@@ -302,13 +302,13 @@ const SEO_CONFIG = {
     career: {
         title: 'Careers at Dadword IT | Join Our Engineering Team',
         meta: {
-            description: 'Explore open roles at Dadword IT. Join a senior-led engineering team building web portals, Shopify apps, and SaaS products with AI-enhanced delivery now.',
+            description: 'Explore open roles at Dadword IT. Join a senior-led engineering team building web portals, Shopify stores, and SaaS products with AI-enhanced delivery now.',
             keywords: 'Dadword IT careers, web developer jobs, Shopify developer jobs, SaaS engineer careers',
             author: 'Dadword IT'
         },
         og: {
             title: 'Careers at Dadword IT | Join Our Engineering Team',
-            description: 'Open roles at Dadword IT. Join a senior-led team building web portals, Shopify apps, and SaaS products.',
+            description: 'Open roles at Dadword IT. Join a senior-led team building web portals, Shopify stores, and SaaS products.',
             image: OG_IMAGE,
             url: `${SITE}/career`,
             type: 'website'
@@ -316,7 +316,7 @@ const SEO_CONFIG = {
         twitter: {
             card: 'summary_large_image',
             title: 'Careers at Dadword IT | Join Our Engineering Team',
-            description: 'Open roles at Dadword IT. Join a senior-led team building web portals, Shopify apps, and SaaS products.',
+            description: 'Open roles at Dadword IT. Join a senior-led team building web portals, Shopify stores, and SaaS products.',
             image: OG_IMAGE
         },
         schema: {
@@ -338,15 +338,15 @@ const SEO_CONFIG = {
         canonical: `${SITE}/career`
     },
     get_a_quote: {
-        title: 'Get a Free Project Quote | Shopify Apps, SaaS & Portals | Dadword IT',
+        title: 'Get a Free Project Quote | SaaS, Shopify & Portals | Dadword IT',
         meta: {
-            description: 'Get a free quote for your Shopify app, SaaS product, web portal, AI or legacy modernization project. Pick what you need and we email a personal quote within 24 hours.',
+            description: 'Get a free quote for your SaaS product, Shopify store, web portal, AI or legacy modernization project. Pick what you need and we email a personal quote within 24 hours.',
             keywords: 'get a quote web development, Shopify app development quote, SaaS development quote, custom software quote, web portal development quote',
             author: 'Dadword IT'
         },
         og: {
             title: 'Get a Free Project Quote | Dadword IT',
-            description: 'Pick what you need for your Shopify app, SaaS, portal or AI project and get a personal quote by email within 24 hours.',
+            description: 'Pick what you need for your SaaS, Shopify, portal or AI project and get a personal quote by email within 24 hours.',
             image: OG_IMAGE,
             url: `${SITE}/get-a-quote`,
             type: 'website'
@@ -354,7 +354,7 @@ const SEO_CONFIG = {
         twitter: {
             card: 'summary_large_image',
             title: 'Get a Free Project Quote | Dadword IT',
-            description: 'Pick what you need for your Shopify app, SaaS, portal or AI project and get a personal quote by email within 24 hours.',
+            description: 'Pick what you need for your SaaS, Shopify, portal or AI project and get a personal quote by email within 24 hours.',
             image: OG_IMAGE
         },
         schema: {
@@ -368,31 +368,31 @@ const SEO_CONFIG = {
         canonical: `${SITE}/get-a-quote`
     },
     lets_talk: {
-        title: 'Book a Strategy Call | Dadword IT',
+        title: 'Book a Free Call | Dadword IT',
         meta: {
-            description: 'Book a free 30-minute strategy call with Dadword IT. Discuss your Shopify app, web portal, or SaaS idea with a senior engineer today — no obligation.',
-            keywords: 'book web development consultation, schedule strategy call, Shopify app consultation, SaaS MVP call',
+            description: 'Book a free 30-minute call with Dadword IT. Discuss your SaaS idea, Shopify store, or web portal with the founder — no obligation.',
+            keywords: 'book web development consultation, schedule free call, Shopify store consultation, SaaS MVP call',
             author: 'Dadword IT'
         },
         og: {
-            title: 'Book a Strategy Call | Dadword IT',
-            description: 'Book a free 30-min strategy call with Dadword IT. Discuss your Shopify app, web portal, or SaaS idea with a senior engineer.',
+            title: 'Book a Free Call | Dadword IT',
+            description: 'Book a free 30-min call with Dadword IT. Discuss your SaaS idea, Shopify store, or web portal with the founder.',
             image: OG_IMAGE,
             url: `${SITE}/lets-talk`,
             type: 'website'
         },
         twitter: {
             card: 'summary_large_image',
-            title: 'Book a Strategy Call | Dadword IT',
-            description: 'Book a free 30-min strategy call with Dadword IT. Discuss your Shopify app, web portal, or SaaS idea with a senior engineer.',
+            title: 'Book a Free Call | Dadword IT',
+            description: 'Book a free 30-min call with Dadword IT. Discuss your SaaS idea, Shopify store, or web portal with the founder.',
             image: OG_IMAGE
         },
         schema: {
             '@context': 'https://schema.org',
             '@type': 'ContactPage',
-            name: 'Book a Strategy Call with Dadword IT',
+            name: 'Book a Free Call with Dadword IT',
             url: `${SITE}/lets-talk`,
-            description: 'Schedule a free 30-minute strategy call with a senior engineer at Dadword IT.',
+            description: 'Schedule a free 30-minute call with the founder of Dadword IT.',
             contactOption: ['Online'],
             areaServed: AREA_SERVED,
             availableLanguage: ['English']
@@ -402,13 +402,13 @@ const SEO_CONFIG = {
     contact_us: {
         title: 'Contact Dadword IT | Project Inquiry',
         meta: {
-            description: 'Send a project inquiry to Dadword IT. Email our team about web portals, Shopify apps, or SaaS builds — we respond within 24 hours. Start your inquiry.',
+            description: 'Send a project inquiry to Dadword IT. Email our team about SaaS builds, Shopify stores, or web portals — we respond within 24 hours. Start your inquiry.',
             keywords: 'Contact Dadword IT, project inquiry, web development agency contact',
             author: 'Dadword IT'
         },
         og: {
             title: 'Contact Dadword IT | Project Inquiry',
-            description: 'Send a project inquiry to Dadword IT. Email our team about web portals, Shopify apps, or SaaS builds — we respond within 24 hours.',
+            description: 'Send a project inquiry to Dadword IT. Email our team about SaaS builds, Shopify stores, or web portals — we respond within 24 hours.',
             image: OG_IMAGE,
             url: `${SITE}/contact-us`,
             type: 'website'
@@ -416,7 +416,7 @@ const SEO_CONFIG = {
         twitter: {
             card: 'summary_large_image',
             title: 'Contact Dadword IT | Project Inquiry',
-            description: 'Send a project inquiry to Dadword IT. Email our team about web portals, Shopify apps, or SaaS builds — we respond within 24 hours.',
+            description: 'Send a project inquiry to Dadword IT. Email our team about SaaS builds, Shopify stores, or web portals — we respond within 24 hours.',
             image: OG_IMAGE
         },
         schema: {
@@ -432,14 +432,14 @@ const SEO_CONFIG = {
         canonical: `${SITE}/contact-us`
     },
     customer_faq: {
-        title: 'FAQ | Web Portals, Shopify Apps & SaaS | Dadword IT',
+        title: 'FAQ | SaaS, Shopify Stores & Web Portals | Dadword IT',
         meta: {
             description: "Answers to common questions about Dadword IT's web portal, Shopify app, and SaaS development services — timelines, process, pricing fit, and how to start.",
             keywords: 'Dadword IT FAQ, web portal development questions, Shopify app development FAQ',
             author: 'Dadword IT'
         },
         og: {
-            title: 'FAQ | Web Portals, Shopify Apps & SaaS | Dadword IT',
+            title: 'FAQ | SaaS, Shopify Stores & Web Portals | Dadword IT',
             description: "Answers to common questions about Dadword IT's web portal, Shopify app, and SaaS development services.",
             image: OG_IMAGE,
             url: `${SITE}/faq`,
@@ -447,7 +447,7 @@ const SEO_CONFIG = {
         },
         twitter: {
             card: 'summary_large_image',
-            title: 'FAQ | Web Portals, Shopify Apps & SaaS | Dadword IT',
+            title: 'FAQ | SaaS, Shopify Stores & Web Portals | Dadword IT',
             description: "Answers to common questions about Dadword IT's web portal, Shopify app, and SaaS development services.",
             image: OG_IMAGE
         },

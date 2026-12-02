@@ -1,20 +1,20 @@
 {
   "order": 5,
-  "name": "Legacy Modernization",
+  "name": "App Rescue",
   "formType": "legacy",
   "seo": {
-    "title": "Legacy App Modernization & Software Rescue | Dadword IT",
-    "description": "Modernize or rescue legacy and half-built web apps: code audits, Angular, PHP and Laravel upgrades, performance and security fixes, without a risky rewrite.",
-    "keywords": "legacy application modernization, software project rescue, take over development project, Angular upgrade services, Laravel upgrade, PHP modernization, web app performance optimization",
-    "ogTitle": "Legacy App Modernization & Project Rescue | Dadword IT",
-    "ogDescription": "Audit, stabilise and modernize ageing or half-built web apps, without a risky full rewrite.",
-    "serviceType": "Legacy application modernization",
-    "schemaDescription": "Modernization and rescue of legacy and unfinished web applications: code audits, framework upgrades for Angular, PHP and Laravel, performance and security fixes, and incremental re-architecture."
+    "title": "App Rescue: Fix Half-Built & AI-Built Web Apps | Dadword IT",
+    "description": "Half-built, buggy or AI-generated app (Lovable, Bolt, Cursor) breaking in production? Free 48-hour code review, then we fix it and launch. US, UK, AU, EU.",
+    "keywords": "fix half-built web app, take over web development project, Lovable app to production, Bolt app developer, fix AI generated code, software project rescue, legacy application modernization, Angular upgrade, Laravel upgrade",
+    "ogTitle": "App Rescue: Half-Built & AI-Built Apps to Production | Dadword IT",
+    "ogDescription": "We take over half-built, buggy or AI-generated web apps, fix what blocks launch and get them live, without a risky rewrite.",
+    "serviceType": "Web app rescue and modernization",
+    "schemaDescription": "Rescue and modernization of half-built, buggy and AI-generated web applications (Lovable, Bolt, Cursor, v0): code reviews, bug fixing, security and performance fixes, framework upgrades for Angular, PHP and Laravel, and launch to production."
   },
   "hero": {
-    "label": "Legacy Modernization & Project Rescue",
+    "label": "App Rescue: Half-Built & AI-Built Apps",
     "h1": "Fix the app you have. <em>Skip the rewrite.</em>",
-    "sub": "Your app is slow, outdated or half-finished, and the original developers are gone. We audit it, stabilise it and modernize it step by step, so it keeps running while it improves. For companies in Australia, Canada, Europe, Israel, the UK and the US.",
+    "sub": "Half-built, buggy, abandoned by the last team, or generated with Lovable, Bolt or Cursor and breaking with real users? We review the code in 48 hours, fix what blocks launch and get it live, then modernize step by step. For founders and companies in Australia, Canada, Europe, Israel, the UK and the US.",
     "cta": "Get a Code Audit",
     "asideTitle": "When teams call us",
     "aside": [

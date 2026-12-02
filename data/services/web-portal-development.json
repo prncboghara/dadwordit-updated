@@ -1,18 +1,18 @@
 {
   "order": 1,
-  "name": "Web Portal Development",
+  "name": "Custom Portals & Internal Tools",
   "formType": "web-portal",
   "seo": {
-    "title": "Custom Web Portal Development Company | Dadword IT",
+    "title": "Custom Client Portals & Internal Tools Development | Dadword IT",
     "description": "Custom web portals: client portals, admin dashboards and multi-tenant B2B platforms in React, Next.js and Node.js. For the US, UK, Canada, Australia, EU & Israel.",
     "keywords": "custom web portal development, client portal development, B2B portal development company, admin dashboard development, multi-tenant platform development, Next.js portal developers",
-    "ogTitle": "Custom Web Portal Development | Dadword IT",
+    "ogTitle": "Custom Portals & Internal Tools | Dadword IT",
     "ogDescription": "Client portals, admin dashboards and multi-tenant B2B platforms, designed and built by a senior team.",
     "serviceType": "Web portal development",
     "schemaDescription": "Design and development of custom web portals: client and customer portals, admin dashboards, internal tools and multi-role, multi-tenant B2B platforms built with React, Next.js, Node.js and Laravel."
   },
   "hero": {
-    "label": "Web Portal Development",
+    "label": "Custom Portals & Internal Tools",
     "h1": "Custom web portals <em>your users actually use.</em>",
     "sub": "Client portals, admin dashboards and multi-tenant B2B platforms that replace spreadsheets, email threads and tools that no longer fit. Designed and built by senior engineers for companies in Australia, Canada, Europe, Israel, the UK and the US.",
     "cta": "Get a Portal Quote",

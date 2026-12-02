@@ -1,89 +1,186 @@
 {
   "order": 2,
-  "name": "Shopify App Development",
+  "name": "Shopify Stores & Configurators",
   "formType": "shopify",
   "seo": {
-    "title": "Shopify App Development Agency | Custom Shopify Apps | Dadword IT",
-    "description": "Custom Shopify apps: bundles, pricing logic, Shopify Functions, admin apps and integrations. Fixed-price builds for the US, UK, Canada, Australia, EU & Israel.",
-    "keywords": "Shopify app development, custom Shopify app developer, Shopify app development agency, Shopify Functions developer, Shopify bundles app, Shopify Plus developer",
-    "ogTitle": "Custom Shopify App Development | Dadword IT",
-    "ogDescription": "Custom and public Shopify apps, bundles and pricing logic, Shopify Functions and integrations, built by a senior team.",
-    "serviceType": "Shopify app development",
-    "schemaDescription": "Custom and public Shopify app development, including bundles and pricing logic with Shopify Functions, embedded admin apps, theme app extensions and integrations with ERPs, CRMs and fulfilment partners."
+    "title": "Shopify Store & Product Configurator Development | Dadword IT",
+    "description": "Custom Shopify stores, product configurators with live pricing, custom themes and apps. Fixed-price builds for brands in the US, UK, Canada, Australia, EU & Israel.",
+    "keywords": "Shopify product configurator, Shopify developer, custom Shopify theme development, Shopify store development agency, Shopify live pricing configurator, Shopify custom app developer, Shopify Plus developer",
+    "ogTitle": "Shopify Stores & Product Configurators | Dadword IT",
+    "ogDescription": "Custom Shopify stores and product configurators with live pricing, plus custom apps when a theme isn't enough. Built by a senior team.",
+    "serviceType": "Shopify store and product configurator development",
+    "schemaDescription": "Custom Shopify store development, product configurators with live pricing, custom themes and sections editable by the merchant, plus custom apps and integrations with ERPs, CRMs and fulfilment partners."
   },
   "hero": {
-    "label": "Shopify App Development",
-    "h1": "Custom Shopify apps, <em>built for how you sell.</em>",
-    "sub": "When off-the-shelf apps can't handle your bundles, pricing or workflows, we build the app your store actually needs. Custom and public apps, Shopify Functions and theme extensions, for merchants and agencies in Australia, Canada, Europe, Israel, the UK and the US.",
-    "cta": "Get a Shopify App Quote",
-    "asideTitle": "What merchants hire us for",
+    "label": "Shopify Stores & Configurators",
+    "h1": "Shopify stores and configurators, <em>built for how you sell.</em>",
+    "sub": "Custom Shopify stores and product configurators with live pricing, for brands whose products don't fit a dropdown. Mobile-first, editable by your team, and extended with custom apps when a theme isn't enough. For brands and agencies in Australia, Canada, Europe, Israel, the UK and the US.",
+    "cta": "Get a Shopify Quote",
+    "asideTitle": "What brands hire us for",
     "aside": [
-      { "t": "Bundles & pricing logic", "d": "Build-your-own bundles, tiered and dynamic pricing, custom discounts with Shopify Functions." },
-      { "t": "Custom admin apps", "d": "Embedded tools for your team inside Shopify admin: orders, inventory, reporting." },
-      { "t": "Integrations", "d": "Connect Shopify to your ERP, CRM, 3PL or internal systems through the Admin API and webhooks." },
-      { "t": "Storefront features", "d": "Theme app extensions and custom sections your team can edit without a developer." },
-      { "t": "Public App Store apps", "d": "From MVP to listing, including billing and Shopify's app review." }
+      {
+        "t": "Product configurators",
+        "d": "Options, add-ons and finishes that update the price live, built into the product page."
+      },
+      {
+        "t": "Custom themes",
+        "d": "A store designed around your brand and catalogue, not a reskinned template."
+      },
+      {
+        "t": "Editable sections",
+        "d": "Your team changes pages, banners and products in the theme editor, without a developer."
+      },
+      {
+        "t": "Large catalogues",
+        "d": "Collections, filters and search that stay fast with thousands of products."
+      },
+      {
+        "t": "Custom apps & integrations",
+        "d": "Bundles, pricing logic and ERP, CRM or 3PL sync when the App Store runs out."
+      }
     ]
   },
   "audience": {
     "label": "Who It's For",
-    "h2": "When the App Store <em>runs out.</em>",
-    "sub": "Most stores start with off-the-shelf apps. You come to us when you're stacking five of them to fake one feature, or when no app does what your business needs.",
+    "h2": "When a template <em>isn't enough.</em>",
+    "sub": "You come to us when your products need more than a variant dropdown, when the theme fights your brand, or when you're stacking apps to fake one feature.",
     "items": [
-      { "t": "Growing Shopify brands", "d": "Replace a stack of overlapping apps with one custom app that fits your catalogue and pricing." },
-      { "t": "Shopify Plus merchants", "d": "Checkout extensions, B2B pricing and integrations that match how your operations already run." },
-      { "t": "SaaS founders", "d": "Turn your product into a public Shopify app, ready for App Store review and billing." },
-      { "t": "Agencies", "d": "Hand off the app build while you keep the client. <a href=\"/white-label\">See white-label partnerships</a>." }
+      {
+        "t": "High-ticket, customisable products",
+        "d": "Saunas, furniture, cabins, bikes: anything where buyers choose options and expect to see the price change."
+      },
+      {
+        "t": "Growing DTC brands",
+        "d": "A custom theme that matches your brand and converts on mobile, editable by your team."
+      },
+      {
+        "t": "Shopify Plus merchants",
+        "d": "Checkout extensions, B2B pricing and integrations that match how your operations already run."
+      },
+      {
+        "t": "Agencies",
+        "d": "Hand off the Shopify build while you keep the client. <a href=\"/white-label\">See white-label partnerships</a>."
+      }
     ]
   },
   "build": {
     "label": "What We Build",
-    "h2": "Shopify apps and features, <em>end to end.</em>",
+    "h2": "Shopify stores and features, <em>end to end.</em>",
     "cards": [
-      { "t": "Custom (private) apps", "d": "Apps built for one store and installed only there. No App Store review, fastest route to a working feature." },
-      { "t": "Public App Store apps", "d": "Multi-store apps with OAuth install, Shopify billing, onboarding and a listing that passes Shopify's review." },
-      { "t": "Bundles, pricing & discounts", "d": "Custom bundles, tiered and dynamic pricing and discount rules, run server-side with Shopify Functions." },
-      { "t": "Theme app extensions", "d": "App blocks and custom sections that merchants add and edit in the theme editor, without touching code." },
-      { "t": "Integrations & automation", "d": "Sync orders, stock and customers with ERPs, CRMs and fulfilment partners using the Admin API and webhooks." },
-      { "t": "Headless storefronts", "d": "Hydrogen or Next.js storefronts on the Storefront API when you need full control over the front end." }
+      {
+        "t": "Product configurators",
+        "d": "Step-by-step builders where every option, add-on and finish updates the price and the cart in real time."
+      },
+      {
+        "t": "Custom theme development",
+        "d": "A theme built from your design or ours, mobile-first, fast, and with sections your team can edit."
+      },
+      {
+        "t": "Store redesigns",
+        "d": "Rebuild an existing store's theme and product pages without losing products, URLs or SEO."
+      },
+      {
+        "t": "Bundles, pricing & discounts",
+        "d": "Custom bundles, tiered pricing and discount rules, run server-side with Shopify Functions."
+      },
+      {
+        "t": "Custom apps",
+        "d": "Apps built for your store when a feature needs logic a theme can't handle, installed only on your store."
+      },
+      {
+        "t": "Integrations & automation",
+        "d": "Sync orders, stock and customers with ERPs, CRMs and fulfilment partners using the Admin API and webhooks."
+      }
     ]
   },
   "proof": {
     "label": "Case Study",
     "h2": "Shopify work, <em>in production.</em>",
     "caseStudy": "The Psycle",
-    "portfolio": ["toxin-dodger", "perfumeonline"],
+    "portfolio": [
+      "toxin-dodger",
+      "perfume-online"
+    ],
     "quote": "Anil Pareek"
   },
   "process": {
-    "h2": "From idea to <em>installed app.</em>",
-    "sub": "Every app is built and tested on a development store first, so your live store is never the test environment.",
+    "h2": "From brief to <em>live store.</em>",
+    "sub": "Every build is made and tested on a development store first, so your live store is never the test environment.",
     "steps": [
-      { "t": "Discovery & app spec", "d": "We map the feature to Shopify's building blocks (Admin API, Functions, extensions) and confirm what your plan supports. Output: a written spec with timeline and fixed price." },
-      { "t": "Prototype on a dev store", "d": "You click through a working prototype with your real products before full development starts." },
-      { "t": "Build & test", "d": "Built with Shopify's app tooling, Polaris and App Bridge for the admin, and tested against real orders, discounts and edge cases." },
-      { "t": "Install or App Store launch", "d": "Custom apps are installed on your store. Public apps go through Shopify's app review, and we handle the submission and any fixes it asks for." },
-      { "t": "Maintenance", "d": "Shopify ships a new API version every quarter. We keep your app current, fix issues and add features on a monthly plan." }
+      {
+        "t": "Discovery & spec",
+        "d": "We map your products, options and pricing rules to Shopify's building blocks and confirm what your plan supports. Output: a written spec with timeline and fixed price."
+      },
+      {
+        "t": "Prototype on a dev store",
+        "d": "You click through the configurator or key pages with your real products before full development starts."
+      },
+      {
+        "t": "Build & test",
+        "d": "Theme, configurator and any app work built and tested on mobile and desktop, against real products, prices and orders."
+      },
+      {
+        "t": "Launch",
+        "d": "We publish the theme, check orders and tracking end to end, and train your team to edit sections."
+      },
+      {
+        "t": "Support",
+        "d": "Fixes after launch, plus a monthly plan for new features, Shopify updates and app API upgrades."
+      }
     ]
   },
   "stack": {
     "h2": "Built on Shopify's <em>own tooling.</em>",
-    "items": ["Shopify Admin GraphQL API", "Storefront API", "Shopify Functions", "Theme app extensions", "Checkout UI extensions", "Polaris", "App Bridge", "Webhooks", "Liquid", "Hydrogen", "Node.js", "React", "PostgreSQL & Prisma"]
+    "items": [
+      "Liquid",
+      "Online Store 2.0 sections",
+      "JavaScript",
+      "Shopify Admin GraphQL API",
+      "Storefront API",
+      "Shopify Functions",
+      "Theme app extensions",
+      "Checkout UI extensions",
+      "Webhooks",
+      "Polaris",
+      "Node.js",
+      "React"
+    ]
   },
   "related": [],
-  "faqH2": "Shopify app <em>questions.</em>",
+  "faqH2": "Shopify <em>questions.</em>",
   "faq": [
-    { "q": "Should I build a custom app or a public Shopify App Store app?", "a": "A custom app is installed on your store only, needs no App Store review and is the fastest route when the problem is specific to your business. A public app is listed on the Shopify App Store for any merchant to install, and has to pass Shopify's app review. We help you pick the right one during discovery." },
-    { "q": "Do I need Shopify Plus?", "a": "No. Most custom apps, admin tools, bundles, pricing and discount logic, and theme app extensions work on every Shopify plan. Some checkout customisations are only available on Shopify Plus, and we tell you up front if your idea needs it." },
-    { "q": "How long does a custom Shopify app take?", "a": "It depends on scope. A focused app such as a bundle or pricing rule is usually much quicker than a public app with billing, onboarding and App Store review. After discovery you get a written scope with a timeline and a fixed price." },
-    { "q": "Who owns the app and the code?", "a": "You do. The code lives in your repository and the app is created in your Shopify Partner or store account. On final payment you own everything, with documentation and access handed over." },
-    { "q": "Will a custom app slow down my store?", "a": "It should not. We build storefront features as theme app extensions that only load where they are used, and run heavy work in the app's backend or in Shopify Functions instead of in your theme." },
-    { "q": "Do you maintain the app after launch?", "a": "Yes. Shopify releases a new API version every quarter and retires old ones, so apps need regular updates. We offer monthly maintenance for API upgrades, fixes and new features." },
-    { "q": "Can you build Shopify apps for my agency's clients?", "a": "Yes. We build Shopify apps and stores white-label for agencies, under your brand and inside your tools. See our white-label partnership page for how it works." }
+    {
+      "q": "Do you build Shopify themes, apps or both?",
+      "a": "Both. Most of our Shopify work is custom themes and product configurators, such as The Psycle's live-pricing sauna configurator and Toxin Dodger's custom theme. When a store needs logic a theme can't handle, such as bundles, pricing rules or an ERP sync, we build a custom app. Every build is custom, not a reskinned template."
+    },
+    {
+      "q": "Can a configurator update the price as customers choose options?",
+      "a": "Yes. Each option, add-on or finish can change the price on the product page instantly, and the final configuration goes to the cart and the order so your team knows exactly what to build."
+    },
+    {
+      "q": "Do I need Shopify Plus?",
+      "a": "No. Custom themes, configurators, bundles, pricing and discount logic work on every Shopify plan. Some checkout customisations are only available on Shopify Plus, and we tell you up front if your idea needs it."
+    },
+    {
+      "q": "How long does a Shopify build take?",
+      "a": "A custom theme or redesign usually takes 3 to 6 weeks. A configurator depends on the number of options and pricing rules. After discovery you get a written scope with a timeline and a fixed price."
+    },
+    {
+      "q": "Can my team edit the store after launch?",
+      "a": "Yes. We build pages from sections you can add, reorder and edit in Shopify's theme editor, and we walk your team through it before launch."
+    },
+    {
+      "q": "Who owns the theme and the code?",
+      "a": "You do. The theme lives in your store, any app is created in your Shopify Partner or store account, and the code is in your repository. On final payment you own everything, with documentation and access handed over."
+    },
+    {
+      "q": "Can you build Shopify stores for my agency's clients?",
+      "a": "Yes. We build Shopify stores, configurators and apps white-label for agencies, under your brand and inside your tools. See our white-label partnership page for how it works."
+    }
   ],
   "cta": {
-    "label": "Start Your App",
+    "label": "Start Your Store",
     "h2": "Tell us what your store <em>needs to do.</em>",
-    "p": "Send the feature you're missing. We'll reply within 24 hours with how we'd build it on Shopify."
+    "p": "Send your store link or the product you want to configure. We'll reply within 24 hours with how we'd build it on Shopify."
   }
 }

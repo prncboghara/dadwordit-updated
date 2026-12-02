@@ -5,15 +5,47 @@
     {
       "id": "shopify",
       "formValue": "Shopify App",
-      "label": "Shopify app",
-      "blurb": "Custom or public app, Functions, extensions",
+      "label": "Shopify store or app",
+      "blurb": "New store, redesign, configurator or custom app",
       "base": {
-        "low": 3000,
-        "high": 6000,
-        "weeks": 3
+        "low": 4000,
+        "high": 7000,
+        "weeks": 4
       },
-      "baseLabel": "App setup, core feature, testing and launch",
+      "baseLabel": "Custom theme, key pages, testing and launch",
       "features": [
+        {
+          "id": "configurator",
+          "label": "Product configurator with live pricing",
+          "hint": "Options and add-ons update the price",
+          "low": 2500,
+          "high": 5000,
+          "weeks": 2
+        },
+        {
+          "id": "redesign",
+          "label": "Redesign of an existing store",
+          "hint": "Keep products, URLs and SEO",
+          "low": 1000,
+          "high": 2000,
+          "weeks": 1
+        },
+        {
+          "id": "migration",
+          "label": "Move from another platform",
+          "hint": "WooCommerce, Wix, Squarespace and others",
+          "low": 1500,
+          "high": 3000,
+          "weeks": 1.5
+        },
+        {
+          "id": "catalogue",
+          "label": "Large catalogue (1,000+ products)",
+          "hint": "Collections, filters, search, bulk import",
+          "low": 1500,
+          "high": 3000,
+          "weeks": 1
+        },
         {
           "id": "functions",
           "label": "Bundles, discounts or pricing logic",
@@ -23,20 +55,12 @@
           "weeks": 1.5
         },
         {
-          "id": "admin",
-          "label": "Embedded admin dashboard",
-          "hint": "Settings, reports inside Shopify admin",
-          "low": 1500,
-          "high": 3000,
-          "weeks": 1
-        },
-        {
-          "id": "storefront",
-          "label": "Storefront widget",
-          "hint": "Theme app extension or app block",
-          "low": 1500,
-          "high": 3000,
-          "weeks": 1
+          "id": "app",
+          "label": "Custom app for your store",
+          "hint": "Admin tools or features a theme can't handle",
+          "low": 3000,
+          "high": 6000,
+          "weeks": 2
         },
         {
           "id": "integration",
@@ -47,24 +71,8 @@
           "weeks": 2
         },
         {
-          "id": "billing",
-          "label": "Public app with plans and billing",
-          "hint": "For selling on the App Store",
-          "low": 2000,
-          "high": 4000,
-          "weeks": 1.5
-        },
-        {
-          "id": "listing",
-          "label": "App Store listing and review",
-          "hint": "Listing, compliance, review fixes",
-          "low": 1000,
-          "high": 2000,
-          "weeks": 1
-        },
-        {
           "id": "plus",
-          "label": "Multi-store or Shopify Plus features",
+          "label": "Shopify Plus features",
           "hint": "Checkout extensions, B2B, markets",
           "low": 1500,
           "high": 3000,
@@ -131,14 +139,6 @@
           "low": 4000,
           "high": 10000,
           "weeks": 3
-        },
-        {
-          "id": "mobile",
-          "label": "Mobile app (iOS and Android)",
-          "hint": "Cross-platform app",
-          "low": 10000,
-          "high": 20000,
-          "weeks": 6
         }
       ]
     },

@@ -1,18 +1,18 @@
 {
   "order": 3,
-  "name": "SaaS Development",
+  "name": "MVP & SaaS Development",
   "formType": "saas",
   "seo": {
-    "title": "SaaS Development Company | SaaS MVP Development | Dadword IT",
+    "title": "SaaS MVP Development for Founders (Next.js, Node) | Dadword IT",
     "description": "SaaS development from MVP to scale: multi-tenant architecture, Stripe billing, auth and dashboards. For startups in the US, UK, Canada, Australia, EU & Israel.",
     "keywords": "SaaS development company, SaaS MVP development, SaaS product development agency, multi-tenant SaaS development, Next.js SaaS developers, Node.js SaaS development",
-    "ogTitle": "SaaS & MVP Development | Dadword IT",
+    "ogTitle": "MVP & SaaS Development for Founders | Dadword IT",
     "ogDescription": "From MVP to scale: SaaS products with multi-tenant architecture, billing and dashboards, built by a senior team.",
     "serviceType": "SaaS product development",
     "schemaDescription": "End-to-end SaaS product development: MVPs, multi-tenant architecture, authentication, Stripe subscription billing, dashboards, APIs and deployment, using Next.js, React, Node.js, Laravel and PostgreSQL."
   },
   "hero": {
-    "label": "SaaS Development",
+    "label": "MVP & SaaS Development",
     "h1": "From MVP to <em>paying customers.</em>",
     "sub": "We design, build and launch SaaS products for founders and product teams: the architecture, billing and admin that make a product work as a business. A senior team for startups in Australia, Canada, Europe, Israel, the UK and the US.",
     "cta": "Get a SaaS Quote",
@@ -117,7 +117,7 @@
       },
       {
         "t": "Build in sprints",
-        "d": "Two-week sprints with a demo at the end of each, in a staging environment you can try yourself."
+        "d": "Short iterations with a demo every week, in a staging environment you can try yourself."
       },
       {
         "t": "Launch",

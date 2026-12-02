@@ -6,7 +6,7 @@
   /* Data-driven service landing page. Content: data/services/<slug>.json
      Fields marked "html" in that file (h1, h2, d, a) are trusted first-party markup. */
   var s = svc;
-  var quoteUrl = '/contact-us' + (s.formType ? '?type=' + s.formType : '');
+  var quoteUrl = '/get-a-quote' + (s.formType ? '?type=' + s.formType : '');
 %>
 
 <%- include('partials/header') %>
@@ -33,7 +33,6 @@
           <a href="<%= quoteUrl %>" class="btn-primary btn-lg"><%= s.hero.cta %></a>
           <a href="/lets-talk" class="btn-outline btn-lg">Book a Free Call</a>
         </div>
-        <p class="sp-est-link"><a href="/get-a-quote<%= s.formType ? '?type=' + s.formType : '' %>">Get a free quote within 24 hours &rarr;</a></p>
         <%- include('partials/upwork-proof', { variant: 'inline' }) %>
       </div>
 
